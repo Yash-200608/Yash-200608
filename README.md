@@ -1,276 +1,247 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=210&section=header&text=Yash%20Choudhary&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20Infrastructure%20%7C%20Edge%20%26%20Distributed%20Systems&descAlignY=64&descSize=18">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=210&section=header&text=Yash%20Choudhary&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20Infrastructure%20%7C%20Edge%20%26%20Distributed%20Systems&descAlignY=64&descSize=18">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=210&section=header&text=Yash%20Choudhary&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20Infrastructure%20%7C%20Edge%20%26%20Distributed%20Systems&descAlignY=64&descSize=18" width="100%" alt="Yash Choudhary"/>
+</picture>
+
 # Yash Choudhary
 
-### AI Systems • ML Infrastructure • Backend • Edge & Distributed Systems
+I build AI systems, not just AI models.
 
-I build **AI systems, not just AI models** — with a focus on memory, reasoning, voice, computer vision, distributed runtimes, and reliable software/hardware integration.
+Memory · Reasoning · Voice · Vision · Distributed Runtimes · Edge Systems
 
-[![GitHub](https://img.shields.io/badge/GitHub-Yash--200608-181717?logo=github)](https://github.com/Yash-200608)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash%20Choudhary-0A66C2?logo=linkedin)](https://www.linkedin.com/in/yash-choudhary-a0a070381/)
+<br>
+
+
+
+
+
+<br><br>
 
 </div>
 
----
+🧠 What I Build
 
-## What I Build
+<div align="center">
 
-My work sits at the intersection of:
+<table>
+<tr>
+<td width="25%" align="center">
+<h3>🧠 Cognitive AI</h3>
+<sub>Memory · Retrieval · Planning · Agents · Tool Use</sub>
+</td>
+<td width="25%" align="center">
+<h3>🔬 ML Systems</h3>
+<sub>Autodiff · Training · Quantization · Profiling</sub>
+</td>
+<td width="25%" align="center">
+<h3>🎙️ Multimodal AI</h3>
+<sub>Voice · Vision · Context · Audio Runtime</sub>
+</td>
+<td width="25%" align="center">
+<h3>🌐 Edge & Distributed</h3>
+<sub>MQTT · Embedded · Sensor Fusion · Cyber-Physical</sub>
+</td>
+</tr>
+</table>
 
-`AI Systems` `ML Engineering` `Backend Infrastructure` `Voice AI` `Computer Vision` `Distributed Systems` `Edge AI` `Embedded Systems`
+</div>
 
-I am particularly interested in turning individual AI capabilities into **coherent, testable and deployable systems**.
+I am interested in turning individual AI capabilities into coherent, testable and deployable systems.
 
-That means working on things such as:
+My work increasingly lives at the layers between a model and the real world: memory, orchestration, service boundaries, device communication, simulation, observability and safety.
 
-* Persistent memory and cognitive architectures
-* Agents, planning and tool execution
-* Autodiff, training infrastructure and model internals
-* Voice identity, context and real-time generation
-* Computer vision and sensor fusion
-* APIs, persistence, queues and service boundaries
-* MQTT, device capabilities and distributed execution
-* Firmware, simulation and cyber-physical systems
+Models are components. Systems are the product.
 
-My engineering bias is toward **explicit interfaces, measurable behavior, reproducible experiments and systems that can survive beyond a demo**.
+🚀 Selected Engineering Work
 
-> **Models are components. Systems are the product.**
+<div align="center">
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-# Selected Engineering Work
+<h2>🧠 <a href="https://github.com/Yash-200608/Brain">Brain</a></h2>
 
-## 🧠 Brain
+<strong>Cognitive Runtime for AI Systems</strong>
 
-### Cognitive Runtime for AI Systems
+A distributed cognitive architecture focused on <b>memory, planning, reasoning, execution and device orchestration</b>.
 
-A distributed cognitive architecture focused on **memory, planning, reasoning, execution and device orchestration**.
+<img src="https://img.shields.io/badge/Architecture-Cognitive%20Runtime-2563eb?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-Memory%20%7C%20Agents%20%7C%20Execution-0f172a?style=flat-square"/>
 
-The system is moving toward a clear separation between cognition, infrastructure and physical-device execution.
+<br><br>
 
-**Core pipeline**
+<b>Core pipeline</b>
 
-```text
-Understand
-    ↓
-Plan
-    ↓
-Retrieve
-    ↓
-Reason
-    ↓
-Act
-    ↓
-Learn
-```
+<code>Understand → Plan → Retrieve → Reason → Act → Learn</code>
 
-**Engineering focus**
+<br><br>
 
-* Session ownership and per-session actors
-* Persistent / episodic / vector memory
-* Typed event and service boundaries
-* Model-provider abstraction
-* Capability registry and deterministic dispatch
-* Approval gates and safety policies
-* Correlation IDs and observability
-* FastAPI services and operator interfaces
-* Automated regression testing
+<b>Engineering focus</b>
 
-[Explore Brain →](https://github.com/Yash-200608/Brain)
+<ul>
+<li>Session ownership + per-session actors</li>
+<li>Persistent / episodic / vector memory</li>
+<li>Typed service boundaries</li>
+<li>Capability registry + deterministic dispatch</li>
+<li>Approval gates + safety policies</li>
+<li>Correlation IDs + observability</li>
+<li>Regression / compatibility testing</li>
+</ul>
 
----
+<a href="https://github.com/Yash-200608/Brain">View repository →</a>
 
-## 🔬 MiniTorch
+</td>
+<td width="50%" valign="top">
 
-### Glass-Box Deep Learning Infrastructure
+<h2>🔬 <a href="https://github.com/Yash-200608/Minitorch">MiniTorch</a></h2>
 
-A deep-learning framework built from first principles to keep the important parts of machine learning **inspectable rather than hidden behind abstractions**.
+<strong>Glass-Box Deep Learning Infrastructure</strong>
 
-**Core engineering areas**
+A deep-learning framework built from first principles so tensors, graphs, gradients and optimization stay <b>inspectable</b>.
 
-* Tensor operations and computation graphs
-* Reverse-mode automatic differentiation
-* Topological graph traversal
-* Optimizers and training loops
-* Data loading and checkpointing
-* Graph optimization and verification
-* Quantization and compression
-* Mixed precision
-* Profiling and performance experiments
-* Deterministic experiment infrastructure
-* Diagnostic tooling for gradients, graphs and models
+<img src="https://img.shields.io/badge/Architecture-From--Scratch%20ML-7c3aed?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-Autodiff%20%7C%20Quantization%20%7C%20Profiling-0f172a?style=flat-square"/>
 
-The project increasingly emphasizes **verification, benchmarks, architecture documentation and reproducibility**, not just implementation.
+<br><br>
 
-[Explore MiniTorch →](https://github.com/Yash-200608/Minitorch)
+<b>Engineering focus</b>
 
----
+<ul>
+<li>Tensor + DAG + reverse-mode autograd</li>
+<li>Topological graph algorithms</li>
+<li>SGD / Adam + training engine</li>
+<li>Graph verification + optimization</li>
+<li>Quantization + compression</li>
+<li>Mixed precision + profiling</li>
+<li>Experiment Lab + diagnostics</li>
+<li>CI + architecture + security documentation</li>
+</ul>
 
-## 🎙️ Voice-Cloning
+<a href="https://github.com/Yash-200608/Minitorch">View repository →</a>
 
-### Persistent Voice Identity & Real-Time Voice Runtime
+</td>
+</tr>
 
-What began as an offline voice-cloning application has evolved into a layered voice system covering **identity, expression, context, memory and runtime behavior**.
+<tr>
+<td width="50%" valign="top">
 
-```text
-Voice Identity
-      ↓
-Expression
-      ↓
-Context
-      ↓
-Memory
-      ↓
-Real-Time Runtime
-      ↓
-Renderer
-```
+<h2>🎙️ <a href="https://github.com/Yash-200608/Voice-Cloning">Voice-Cloning</a></h2>
 
-**Engineering focus**
+<strong>Persistent Voice Identity & Real-Time Voice Runtime</strong>
 
-* Stable voice identities
-* Versioned voice metadata
-* Speaker embedding persistence
-* Expression and style control
-* Context-aware rendering policies
-* Identity-scoped pronunciation/style memory
-* Interruption and cancellation
-* TTFA / TTFP / RTF measurement
-* Testable fake model/renderer infrastructure
-* Real-time chunked generation
+A layered voice system covering <b>identity, expression, context, memory and runtime behavior</b>.
 
-The current real-time mode uses **chunked generation and buffered playback**, rather than claiming native model streaming.
+<img src="https://img.shields.io/badge/Architecture-Voice%20Runtime-ec4899?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-Identity%20%7C%20Memory%20%7C%20Realtime-0f172a?style=flat-square"/>
 
-[Explore Voice-Cloning →](https://github.com/Yash-200608/Voice-Cloning)
+<br><br>
 
----
+<code>Identity → Expression → Context → Memory → Runtime → Renderer</code>
 
-## 🌲 AEIOS
+<br><br>
 
-### Distributed Cyber-Physical Environmental Intelligence
+<ul>
+<li>Versioned voice identities</li>
+<li>Speaker embedding persistence</li>
+<li>Context-aware rendering</li>
+<li>Pronunciation / style memory</li>
+<li>TTFA / TTFP / RTF metrics</li>
+<li>Fake renderer/model harness</li>
+<li>Chunked generation + buffered playback</li>
+</ul>
 
-A systems project designed around **edge intelligence, unreliable connectivity, power constraints and autonomous operation** in remote environments.
+<a href="https://github.com/Yash-200608/Voice-Cloning">View repository →</a>
 
-**Engineering focus**
+</td>
+<td width="50%" valign="top">
 
-* Hierarchical edge intelligence
-* Offline-first operation
-* LoRa communications
-* Frozen wire protocols
-* Firmware / HAL / driver isolation
-* Static-allocation-first embedded design
-* Requirements traceability
-* Verification and validation
-* Architecture Decision Records
-* Hardware-independent simulation
-* Digital-twin style experimentation
+<h2>🌲 <a href="https://github.com/Yash-200608/AEIOS">AEIOS</a></h2>
 
-This project is particularly important to me because it connects **AI software with real physical constraints**.
+<strong>Distributed Cyber-Physical Environmental Intelligence</strong>
 
-[Explore AEIOS →](https://github.com/Yash-200608/AEIOS)
+A systems project designed around <b>edge intelligence, unreliable connectivity, power constraints and autonomous operation</b>.
 
----
+<img src="https://img.shields.io/badge/Architecture-Cyber--Physical-16a34a?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-Edge%20%7C%20LoRa%20%7C%20Firmware-0f172a?style=flat-square"/>
 
-## 💳 Subscription & Billing Service
+<br><br>
 
-### Modular SaaS Billing Backend
+<ul>
+<li>Hierarchical edge intelligence</li>
+<li>Offline-first operation</li>
+<li>LoRa communication + frozen protocols</li>
+<li>Firmware / HAL / driver isolation</li>
+<li>Requirements traceability</li>
+<li>Verification + validation</li>
+<li>ADR-driven architecture</li>
+<li>Hardware-independent simulation</li>
+</ul>
 
-A dedicated billing service designed to separate subscription and payment concerns from the main HRM application.
+<a href="https://github.com/Yash-200608/AEIOS">View repository →</a>
 
-**Owns**
+</td>
+</tr>
+</table>
 
-* Organizations and plans
-* Subscription and trial lifecycle
-* Usage limits
-* Feature gating
-* Invoices
-* Payments
-* Refunds and credits
-* Operator authentication
-* Background jobs
-* Outbox / inbox event flows
+</div>
 
-**Stack**
+🧩 More Engineering Work
 
-`TypeScript` `Node.js` `Express` `MongoDB` `Redis` `BullMQ` `JWT` `Razorpay` `S3` `OpenAPI`
+<div align="center">
 
-[Explore Subscription Billing →](https://github.com/Yash-200608/-Subscription-Billing-Service)
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3>💳 Subscription Billing</h3>
+<p>Modular SaaS billing backend separating subscription and payment concerns from the main application.</p>
+<code>TypeScript</code> <code>Redis</code> <code>BullMQ</code> <code>MongoDB</code>
+<br><br>
+<a href="https://github.com/Yash-200608/-Subscription-Billing-Service">Explore →</a>
+</td>
+<td width="33%" valign="top">
+<h3>🦷 DENTOVISION</h3>
+<p>AI-assisted dental radiograph analysis platform combining computer vision with a service-oriented backend.</p>
+<code>FastAPI</code> <code>YOLO</code> <code>DICOM</code> <code>Docker</code>
+<br><br>
+<a href="https://github.com/Yash-200608/DENTOVISION">Explore →</a>
+</td>
+<td width="33%" valign="top">
+<h3>🦾 Mobility Assistant</h3>
+<p>Edge-oriented rehabilitation platform combining vision, IMU telemetry, sensor fusion and voice interaction.</p>
+<code>OpenCV</code> <code>YOLOv8</code> <code>IMU</code> <code>Arduino</code>
+<br><br>
+<a href="https://github.com/Yash-200608/mobility-assistant">Explore →</a>
+</td>
+</tr>
+</table>
 
----
+</div>
 
-## 🦷 DENTOVISION
+⚙️ How I Engineer
 
-### AI-Assisted Dental Radiograph Analysis
+<div align="center">
 
-A FastAPI-based inference platform for dental radiograph analysis combining computer vision with a service-oriented backend.
+<table>
+<tr>
+<td align="center" width="16%"><b>01</b><br><br>Policy<br>≠<br>Mechanism</td>
+<td align="center" width="16%"><b>02</b><br><br>Explicit<br>Contracts</td>
+<td align="center" width="16%"><b>03</b><br><br>Replaceable<br>Dependencies</td>
+<td align="center" width="16%"><b>04</b><br><br>Measured<br>Behavior</td>
+<td align="center" width="16%"><b>05</b><br><br>Migration<br>Discipline</td>
+<td align="center" width="20%"><b>06</b><br><br>System<br>Thinking</td>
+</tr>
+</table>
 
-**Engineering focus**
+</div>
 
-* YOLO-based detection
-* DICOM handling
-* Image preprocessing
-* Inference abstraction
-* API/service separation
-* Structured configuration
-* Docker deployment
-* Automated API testing
-* Logging and operational behavior
-
-[Explore DENTOVISION →](https://github.com/Yash-200608/DENTOVISION)
-
----
-
-## 🦾 Mobility Assistant
-
-### Gait Analysis • Fall Prevention • Assistive Navigation
-
-An edge-oriented rehabilitation platform combining **vision, IMU telemetry, sensor fusion and voice interaction**.
-
-**Engineering areas**
-
-* Human pose estimation
-* YOLO-based obstacle perception
-* IMU + vision fusion
-* State-based fall detection
-* Assistive navigation
-* Safety alerts
-* Arduino integration
-* Local speech recognition
-* Software-only fallback paths
-
-[Explore Mobility Assistant →](https://github.com/Yash-200608/mobility-assistant)
-
----
-
-# How I Engineer
-
-### 01 — Separate policy from mechanism
-
-Domain decisions should not be tightly coupled to transports, vendors, models or hardware.
-
-### 02 — Prefer explicit contracts
-
-Typed models, protocols, adapters, registries and service boundaries make complex systems easier to reason about.
-
-### 03 — Make expensive dependencies replaceable
-
-Heavy models and external services should have simulation, fake or lightweight paths where practical.
-
-### 04 — Measure instead of marketing
-
-Performance claims should come from reproducible measurements with a clearly defined workload.
-
-### 05 — Treat migrations as engineering work
-
-Legacy compatibility layers should have explicit ownership, boundaries and retirement criteria.
-
-### 06 — Build for the system, not the demo
-
-A successful prototype answers **“can it work?”**
+A successful prototype answers “can it work?”
 
 A good system answers:
 
-```text
 Can it work?
 Can it be tested?
 Can it be measured?
@@ -278,156 +249,166 @@ Can it fail safely?
 Can it be deployed?
 Can it be maintained?
 Can it be replaced?
-```
 
----
-
-# Technical Toolkit
-
-### Languages
-
-`Python` `C` `C++` `TypeScript` `JavaScript`
-
-### AI / ML
-
-`PyTorch` `NumPy` `LLMs` `RAG` `Memory-Augmented AI` `Multi-Agent Systems` `Autodiff` `Quantization` `Computer Vision` `Speech AI`
-
-### AI Infrastructure
-
-`FastAPI` `Node.js` `Express` `Docker` `MQTT` `Ollama` `ChromaDB` `SQLite` `MongoDB` `Redis` `BullMQ`
-
-### Vision / Edge
-
-`OpenCV` `MediaPipe` `YOLOv8` `ESP-IDF` `Arduino` `LoRa` `IMU Sensor Fusion`
-
-### Engineering
-
-`Git` `GitHub Actions` `pytest` `REST APIs` `OpenAPI` `Type Checking` `Observability` `Architecture Decision Records`
-
----
-
-# Experience & Learning
-
-### Education
-
-**B.Tech — Computer Science & Engineering (AI/ML)**
-
-**100% Merit Scholarship Recipient**
-
-### Certifications & Programs
-
-* Microsoft Azure AI Fundamentals — **AI-900**
-* Microsoft Azure Fundamentals — **AZ-900**
-* Deloitte Data Analytics Job Simulation
-* Investment Banking Job Simulation — Forage
-
-### Engineering Contributions
-
-**Colado**
-
-Contributed across engineering and product workflows involving frontend work, AI interaction, context retention and LLM-oriented improvements.
-
-**SGT Navigator**
-
-Contributed to backend engineering and platform development involving APIs, authentication, database operations and university-focused workflows.
-
----
-
-# Current Direction
-
-I am increasingly interested in the gap between **“AI capability”** and **“AI system.”**
-
-My current direction looks roughly like this:
-
-```text
-Prototype
-    ↓
-Domain Model
-    ↓
-Architecture
-    ↓
-Tests & Simulation
-    ↓
-Observability
-    ↓
-Deployment
-    ↓
-Maintenance
-    ↓
-Retirement / Replacement
-```
-
-The long-term goal is to build systems that can:
-
-```text
-Remember
-   ↓
-Reason
-   ↓
-Perceive
-   ↓
-Plan
-   ↓
-Act
-   ↓
-Adapt
-```
-
-and do so **reliably in the real world**.
-
----
-
-# What I'm Exploring
-
-`AI Systems Architecture`
-
-`Memory & Cognitive Architectures`
-
-`Agentic Systems`
-
-`ML Infrastructure`
-
-`Voice AI`
-
-`Computer Vision`
-
-`Distributed AI`
-
-`Edge Intelligence`
-
-`Embedded Systems`
-
-`Human-AI Interaction`
-
-`AI + Hardware`
-
----
-
-# A Few Things I Care About
-
-```text
-Correctness > Hype
-Architecture > Glue Code
-Measurement > Claims
-Interfaces > Coupling
-Reproducibility > “Works on my machine”
-Systems > Isolated Models
-```
-
----
-
-# Connect
-
-📧 **Email:** [yashkadyan2008@gmail.com](mailto:yashkadyan2008@gmail.com)
-
-💼 **LinkedIn:** [Yash Choudhary](https://www.linkedin.com/in/yash-choudhary-a0a070381/)
-
-🐙 **GitHub:** [Yash-200608](https://github.com/Yash-200608)
-
----
+🛠️ Technical Toolkit
 
 <div align="center">
 
-### Building systems that are inspectable, measurable and useful.
+<img src="https://skillicons.dev/icons?i=python,c,cpp,typescript,javascript,git,github,linux,docker,mongodb,redis,nodejs,fastapi,pytorch,opencv&perline=8" alt="Technology stack"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/AI%20Systems-Memory%20%7C%20Agents%20%7C%20RAG-2563eb?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ML%20Systems-Autodiff%20%7C%20Quantization%20%7C%20Profiling-7c3aed?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Edge%20Systems-MQTT%20%7C%20LoRa%20%7C%20Embedded-16a34a?style=for-the-badge"/>
+
+<br>
+
+<code>Python</code> <code>C</code> <code>C++</code> <code>TypeScript</code> <code>JavaScript</code>
+<code>PyTorch</code> <code>NumPy</code> <code>FastAPI</code> <code>Node.js</code> <code>Express</code>
+<code>Docker</code> <code>MQTT</code> <code>Ollama</code> <code>ChromaDB</code> <code>SQLite</code>
+<code>MongoDB</code> <code>Redis</code> <code>BullMQ</code> <code>OpenCV</code> <code>MediaPipe</code>
+<code>YOLOv8</code> <code>ESP-IDF</code> <code>Arduino</code> <code>LoRa</code> <code>GitHub Actions</code>
+
+</div>
+
+📊 GitHub Activity
+
+<div align="center">
+
+<a href="https://github.com/Yash-200608">
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Yash-200608&theme=github_dark" alt="GitHub statistics"/>
+</a>
+<a href="https://github.com/Yash-200608">
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yash-200608&theme=github_dark&exclude=HTML,CSS,Jupyter%20Notebook" alt="Top languages"/>
+</a>
+
+<br><br>
+
+<a href="https://github.com/Yash-200608">
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yash-200608&theme=github_dark" alt="GitHub activity"/>
+</a>
+
+</div>
+
+The cards above are generated from your public GitHub activity. The “Top Languages” card reflects repository language composition rather than programming skill level.
+
+🎓 Experience & Learning
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+Education
+
+B.Tech — Computer Science & Engineering (AI/ML)
+
+🏆 100% Merit Scholarship Recipient
+
+Certifications
+
+AI-900 · AZ-900
+
+Deloitte Data Analytics Job Simulation
+
+Investment Banking Job Simulation — Forage
+
+</td>
+<td width="50%" valign="top">
+
+Engineering Contributions
+
+Colado
+
+Frontend and AI-oriented product engineering, including context retention and LLM workflow improvements.
+
+SGT Navigator
+
+Backend engineering involving APIs, authentication, database operations and university-focused workflows.
+
+</td>
+</tr>
+</table>
+
+</div>
+
+🧭 Current Direction
+
+<div align="center">
+
+From AI Capability → AI System
+
+Prototype
+↓
+Domain Model
+↓
+Architecture
+↓
+Tests & Simulation
+↓
+Observability
+↓
+Deployment
+↓
+Maintenance
+↓
+Retirement / Replacement
+
+</div>
+
+The long-term goal is to build systems that can:
+
+<div align="center">
+
+REMEMBER → REASON → PERCEIVE → PLAN → ACT → ADAPT
+
+</div>
+
+and do so reliably in the real world.
+
+🎯 What I'm Exploring
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/AI%20Architecture-Cognitive%20Systems-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agents-Memory%20%7C%20Planning-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ML%20Infrastructure-Autodiff%20%7C%20Compression-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Voice%20AI-Identity%20%7C%20Realtime-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Computer%20Vision-Perception%20%7C%20Fusion-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Edge%20AI-Embedded%20%7C%20Offline-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Distributed%20Systems-Devices%20%7C%20Protocols-111827?style=for-the-badge"/>
+
+</div>
+
+✦ A Few Things I Care About
+
+<div align="center">
+
+Correctness > Hype   ·   Architecture > Glue Code   ·   Measurement > Claims
+
+Interfaces > Coupling   ·   Reproducibility > “Works on my machine”   ·   Systems > Isolated Models
+
+</div>
+
+<div align="center">
+
+Let's Build Something Real.
+
+<a href="mailto:yashkadyan2008@gmail.com">
+<img src="https://img.shields.io/badge/Email-yashkadyan2008%40gmail.com-334155?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/yash-choudhary-a0a070381/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br><br>
+
+<sub>Building systems that are inspectable, measurable and useful.</sub>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e293b,100:0f172a&height=110&section=footer" width="100%" alt="Footer"/>
 
 </div>
