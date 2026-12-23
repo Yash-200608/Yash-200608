@@ -40,19 +40,8 @@ I build the parts around a model that make it useful: the scheduler that runs it
 <table>
 <tr>
 <td width="50%" valign="top">
-
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123484","primaryTextColor":"#F2F6FF","primaryBorderColor":"#B4C8F8","lineColor":"#6E93E8","textColor":"#F2F6FF","edgeLabelBackground":"#17409F","fontSize":"18px"}}}%%
-flowchart LR
-R[Researcher] -->|job| C[Controller]
-C --> A[Idle PC]:::hot
-C --> B[Idle PC]:::hot
-C -.->|waits| P[PC in use]
-classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
-```
-
-<h3><a href="https://github.com/Yash-200608/UDCS">UDCS</a></h3>
-<strong>University Distributed Compute System</strong>
+<a href="https://github.com/Yash-200608/UDCS"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:123484,100:17409F&height=230&section=header&text=UDCS&fontSize=84&fontColor=FFFFFF&fontAlignY=42&desc=Idle%20lab%20PCs%2C%20shared%20compute&descSize=34&descAlignY=72" width="100%" alt="UDCS: Idle lab PCs, shared compute"></a>
+<h3><a href="https://github.com/Yash-200608/UDCS">University Distributed Compute System</a></h3>
 <p>Turns idle lab PCs into a shared CPU and GPU pool for researchers. <b>The person at the keyboard always comes first.</b></p>
 <img src="https://img.shields.io/badge/Python-FastAPI%20%7C%20PostgreSQL-17409F?style=flat-square&labelColor=123484" alt="Python, FastAPI, PostgreSQL">
 <img src="https://img.shields.io/badge/Status-working%20on%20one%20PC-FFD447?style=flat-square&labelColor=123484" alt="Status: working on one PC">
@@ -68,19 +57,8 @@ classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
 <a href="https://github.com/Yash-200608/UDCS">View repository →</a>
 </td>
 <td width="50%" valign="top">
-
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123484","primaryTextColor":"#F2F6FF","primaryBorderColor":"#B4C8F8","lineColor":"#6E93E8","textColor":"#F2F6FF","edgeLabelBackground":"#17409F","fontSize":"18px"}}}%%
-flowchart LR
-C[Circuit] --> K[GPU kernels]:::hot
-K --> S[Samples]
-K --> E[Expectations]
-Q[Qiskit] <--> C
-classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
-```
-
-<h3><a href="https://github.com/Yash-200608/gpu-quantum-sim">qsim</a></h3>
-<strong>GPU Quantum Circuit Simulator</strong>
+<a href="https://github.com/Yash-200608/gpu-quantum-sim"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:123484,100:17409F&height=230&section=header&text=qsim&fontSize=84&fontColor=FFFFFF&fontAlignY=42&desc=29%20qubits%20on%20one%20GPU&descSize=34&descAlignY=72" width="100%" alt="qsim: 29 qubits on one GPU"></a>
+<h3><a href="https://github.com/Yash-200608/gpu-quantum-sim">GPU Quantum Circuit Simulator</a></h3>
 <p>A state-vector simulator with gate kernels written from scratch on CUDA tensors. <b>Over 2× faster than Qiskit Aer on a 29-qubit QFT.</b></p>
 <img src="https://img.shields.io/badge/Python-PyTorch%20%7C%20CUDA-17409F?style=flat-square&labelColor=123484" alt="Python, PyTorch, CUDA">
 <img src="https://img.shields.io/badge/Status-benchmarked-FFD447?style=flat-square&labelColor=123484" alt="Status: benchmarked">
@@ -98,19 +76,8 @@ classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123484","primaryTextColor":"#F2F6FF","primaryBorderColor":"#B4C8F8","lineColor":"#6E93E8","textColor":"#F2F6FF","edgeLabelBackground":"#17409F","fontSize":"18px"}}}%%
-flowchart LR
-X[x] --> M((×))
-W[w] --> M
-M <-->|values, gradients| R[ReLU]
-R <--> L[Loss]:::hot
-classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
-```
-
-<h3><a href="https://github.com/Yash-200608/Minitorch">MiniTorch</a></h3>
-<strong>Glass-Box Deep Learning Framework</strong>
+<a href="https://github.com/Yash-200608/Minitorch"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:123484,100:17409F&height=230&section=header&text=MiniTorch&fontSize=84&fontColor=FFFFFF&fontAlignY=42&desc=Autograd%20you%20can%20see%20inside&descSize=34&descAlignY=72" width="100%" alt="MiniTorch: Autograd you can see inside"></a>
+<h3><a href="https://github.com/Yash-200608/Minitorch">Glass-Box Deep Learning Framework</a></h3>
 <p>Autograd, training and compression built from first principles on NumPy, so <b>every gradient can be inspected.</b></p>
 <img src="https://img.shields.io/badge/Python-NumPy-17409F?style=flat-square&labelColor=123484" alt="Python, NumPy">
 <img src="https://img.shields.io/badge/Status-core%20complete-FFD447?style=flat-square&labelColor=123484" alt="Status: core complete">
@@ -126,19 +93,8 @@ classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
 <a href="https://github.com/Yash-200608/Minitorch">View repository →</a>
 </td>
 <td width="50%" valign="top">
-
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123484","primaryTextColor":"#F2F6FF","primaryBorderColor":"#B4C8F8","lineColor":"#6E93E8","textColor":"#F2F6FF","edgeLabelBackground":"#17409F","fontSize":"18px"}}}%%
-flowchart LR
-B[Brain]:::hot <-->|signed MQTT| J[Jarvis]
-J --> P[PC]
-J --> H[Phone]
-J --> A[Arduino]
-classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
-```
-
-<h3><a href="https://github.com/Yash-200608/Brain">Brain</a> + <a href="https://github.com/Yash-200608/Jarvis-2.0">Jarvis 2.0</a></h3>
-<strong>Local-First Assistant, Split in Two</strong>
+<a href="https://github.com/Yash-200608/Brain"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:123484,100:17409F&height=230&section=header&text=Brain%20%2B%20Jarvis&fontSize=84&fontColor=FFFFFF&fontAlignY=42&desc=One%20thinks%2C%20one%20acts&descSize=34&descAlignY=72" width="100%" alt="Brain + Jarvis: One thinks, one acts"></a>
+<h3><a href="https://github.com/Yash-200608/Brain">Local-First Assistant, Split in Two</a></h3>
 <p>Brain remembers, plans and gives permission. Jarvis is the voice and hands. <b>Risky actions wait for separate approval.</b></p>
 <img src="https://img.shields.io/badge/Python-FastAPI%20%7C%20Ollama%20%7C%20MQTT-17409F?style=flat-square&labelColor=123484" alt="Python, FastAPI, Ollama, MQTT">
 <img src="https://img.shields.io/badge/Status-in%20development-FFD447?style=flat-square&labelColor=123484" alt="Status: in development">
@@ -151,23 +107,13 @@ classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
 <li>Wake word, PC control and phone control</li>
 <li>Jarvis extends Microsoft's <a href="https://github.com/microsoft/JARVIS">HuggingGPT</a></li>
 </ul>
-<a href="https://github.com/Yash-200608/Brain">View repository →</a>
+<a href="https://github.com/Yash-200608/Brain">View Brain →</a> · <a href="https://github.com/Yash-200608/Jarvis-2.0">View Jarvis 2.0 →</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123484","primaryTextColor":"#F2F6FF","primaryBorderColor":"#B4C8F8","lineColor":"#6E93E8","textColor":"#F2F6FF","edgeLabelBackground":"#17409F","fontSize":"18px"}}}%%
-flowchart LR
-I[Incident report] --> F[Facts + quotes]
-F --> H[Hypotheses]
-H --> P[Person decides]:::hot
-classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
-```
-
-<h3><a href="https://github.com/Yash-200608/rca-copilot">RCA Copilot</a></h3>
-<strong>AI-Assisted Root Cause Analysis</strong>
+<a href="https://github.com/Yash-200608/rca-copilot"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:123484,100:17409F&height=230&section=header&text=RCA%20Copilot&fontSize=84&fontColor=FFFFFF&fontAlignY=42&desc=From%20incident%20to%20evidence&descSize=34&descAlignY=72" width="100%" alt="RCA Copilot: From incident to evidence"></a>
+<h3><a href="https://github.com/Yash-200608/rca-copilot">AI-Assisted Root Cause Analysis</a></h3>
 <p>Turns a drug-manufacturing incident report into a draft investigation, with <b>each value checked against a quote in the source.</b></p>
 <img src="https://img.shields.io/badge/LangGraph-FastAPI%20%7C%20React-17409F?style=flat-square&labelColor=123484" alt="LangGraph, FastAPI, React">
 <img src="https://img.shields.io/badge/Status-prototype-FFD447?style=flat-square&labelColor=123484" alt="Status: prototype">
@@ -183,18 +129,8 @@ classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
 <a href="https://github.com/Yash-200608/rca-copilot">View repository →</a>
 </td>
 <td width="50%" valign="top">
-
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123484","primaryTextColor":"#F2F6FF","primaryBorderColor":"#B4C8F8","lineColor":"#6E93E8","textColor":"#F2F6FF","edgeLabelBackground":"#17409F","fontSize":"18px"}}}%%
-flowchart LR
-A[Sensor node] -->|LoRa| G[Gateway]:::hot
-B[Sensor node] -->|LoRa| G
-G --> D[Dashboard]
-classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
-```
-
-<h3><a href="https://github.com/Yash-200608/AEIOS">AEIOS</a></h3>
-<strong>Environmental Intelligence for Remote Places</strong>
+<a href="https://github.com/Yash-200608/AEIOS"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:123484,100:17409F&height=230&section=header&text=AEIOS&fontSize=84&fontColor=FFFFFF&fontAlignY=42&desc=Sensing%20beyond%20the%20internet&descSize=34&descAlignY=72" width="100%" alt="AEIOS: Sensing beyond the internet"></a>
+<h3><a href="https://github.com/Yash-200608/AEIOS">Environmental Intelligence for Remote Places</a></h3>
 <p>Air and climate sensing for forests and mountains, designed for <b>solar power and no internet.</b> Built with <a href="https://github.com/Rao-Piyush-Yadav">Rao Piyush Yadav</a>.</p>
 <img src="https://img.shields.io/badge/ESP--IDF-LoRa%20%7C%20TypeScript-17409F?style=flat-square&labelColor=123484" alt="ESP-IDF, LoRa, TypeScript">
 <img src="https://img.shields.io/badge/Status-in%20development-FFD447?style=flat-square&labelColor=123484" alt="Status: in development">
@@ -379,12 +315,16 @@ Backend work on APIs, authentication, databases and university workflows.
 
 ## 🧭 Where I'm heading
 
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123484","primaryTextColor":"#F2F6FF","primaryBorderColor":"#B4C8F8","lineColor":"#6E93E8","textColor":"#F2F6FF","edgeLabelBackground":"#17409F","fontSize":"18px"}}}%%
-flowchart LR
-A([Remember]) --> B([Reason]) --> C([Perceive]) --> D([Plan]) --> E([Act]) --> F([Adapt]):::hot
-classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
-```
+<div align="center">
+
+<img src="https://img.shields.io/badge/1-Remember-17409F?style=for-the-badge&labelColor=123484" alt="1. Remember">
+<img src="https://img.shields.io/badge/2-Reason-17409F?style=for-the-badge&labelColor=123484" alt="2. Reason">
+<img src="https://img.shields.io/badge/3-Perceive-17409F?style=for-the-badge&labelColor=123484" alt="3. Perceive">
+<img src="https://img.shields.io/badge/4-Plan-17409F?style=for-the-badge&labelColor=123484" alt="4. Plan">
+<img src="https://img.shields.io/badge/5-Act-17409F?style=for-the-badge&labelColor=123484" alt="5. Act">
+<img src="https://img.shields.io/badge/6-Adapt-FFD447?style=for-the-badge&labelColor=123484" alt="6. Adapt">
+
+</div>
 
 I want to build systems that can do all six reliably in the real world. The next steps:
 
