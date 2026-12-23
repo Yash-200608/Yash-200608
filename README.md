@@ -1,414 +1,405 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=210&section=header&text=Yash%20Choudhary&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20Infrastructure%20%7C%20Edge%20%26%20Distributed%20Systems&descAlignY=64&descSize=18">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=210&section=header&text=Yash%20Choudhary&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20Infrastructure%20%7C%20Edge%20%26%20Distributed%20Systems&descAlignY=64&descSize=18">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=210&section=header&text=Yash%20Choudhary&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20Infrastructure%20%7C%20Edge%20%26%20Distributed%20Systems&descAlignY=64&descSize=18" width="100%" alt="Yash Choudhary"/>
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:123484,100:17409F&height=230&section=header&text=Yash%20Choudhary&fontSize=62&fontColor=FFFFFF&fontAlignY=42&desc=Models%20are%20components.%20Systems%20are%20the%20product.&descSize=22&descAlignY=68" width="100%" alt="Yash Choudhary. Models are components. Systems are the product.">
 
-# Yash Choudhary
+<b>B.Tech CSE (AI/ML) at SGT University</b> · Now building <a href="https://github.com/Yash-200608/UDCS">UDCS</a>, a campus compute pool
 
-I build AI systems, not just AI models.
-
-Memory · Reasoning · Voice · Vision · Distributed Runtimes · Edge Systems
-
-<br>
-
-
-
-
-
-<br><br>
+<a href="mailto:yashkadyan2008@gmail.com"><img src="https://img.shields.io/badge/Email-me-17409F?style=for-the-badge&logo=gmail&logoColor=white&labelColor=123484" alt="Email me"></a>
+<a href="https://www.linkedin.com/in/yash-choudhary-a0a070381/"><img src="https://img.shields.io/badge/LinkedIn-connect-17409F?style=for-the-badge&labelColor=123484" alt="Connect on LinkedIn"></a>
+<a href="#demos"><img src="https://img.shields.io/badge/Live-demos-FFD447?style=for-the-badge&labelColor=123484" alt="See live demos"></a>
 
 </div>
 
-🧠 What I Build
+I build the parts around a model that make it useful: the scheduler that runs it, the memory it draws on, the hardware it reaches, and the tests that show whether it works. I like to build things from scratch first, then compare them with the best existing tool.
 
-<div align="center">
+## 🧩 What I build
 
 <table>
 <tr>
-<td width="25%" align="center">
-<h3>🧠 Cognitive AI</h3>
-<sub>Memory · Retrieval · Planning · Agents · Tool Use</sub>
+<td width="25%" align="center" valign="top">
+<h3>🖥️ Compute</h3>
+<sub>Scheduling · Sandboxing · GPU kernels · Geometry</sub>
 </td>
-<td width="25%" align="center">
-<h3>🔬 ML Systems</h3>
-<sub>Autodiff · Training · Quantization · Profiling</sub>
+<td width="25%" align="center" valign="top">
+<h3>🔬 ML</h3>
+<sub>Autograd · Quantization · Baselines · Evaluation</sub>
 </td>
-<td width="25%" align="center">
-<h3>🎙️ Multimodal AI</h3>
-<sub>Voice · Vision · Context · Audio Runtime</sub>
+<td width="25%" align="center" valign="top">
+<h3>🧠 Agents</h3>
+<sub>Memory · Planning · Tool use · Human approval</sub>
 </td>
-<td width="25%" align="center">
-<h3>🌐 Edge & Distributed</h3>
-<sub>MQTT · Embedded · Sensor Fusion · Cyber-Physical</sub>
+<td width="25%" align="center" valign="top">
+<h3>📡 Edge AI</h3>
+<sub>LoRa · MQTT · Sensors · Vision · Voice</sub>
 </td>
 </tr>
 </table>
 
-</div>
-
-I am interested in turning individual AI capabilities into coherent, testable and deployable systems.
-
-My work increasingly lives at the layers between a model and the real world: memory, orchestration, service boundaries, device communication, simulation, observability and safety.
-
-Models are components. Systems are the product.
-
-🚀 Selected Engineering Work
-
-<div align="center">
+## 🚀 Selected engineering work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h2>🧠 <a href="https://github.com/Yash-200608/Brain">Brain</a></h2>
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123484","primaryTextColor":"#F2F6FF","primaryBorderColor":"#B4C8F8","lineColor":"#6E93E8","textColor":"#F2F6FF","edgeLabelBackground":"#17409F","fontSize":"18px"}}}%%
+flowchart LR
+R[Researcher] -->|job| C[Controller]
+C --> A[Idle PC]:::hot
+C --> B[Idle PC]:::hot
+C -.->|waits| P[PC in use]
+classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
+```
 
-<strong>Cognitive Runtime for AI Systems</strong>
-
-A distributed cognitive architecture focused on <b>memory, planning, reasoning, execution and device orchestration</b>.
-
-<img src="https://img.shields.io/badge/Architecture-Cognitive%20Runtime-2563eb?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-Memory%20%7C%20Agents%20%7C%20Execution-0f172a?style=flat-square"/>
-
-<br><br>
-
-<b>Core pipeline</b>
-
-<code>Understand → Plan → Retrieve → Reason → Act → Learn</code>
-
-<br><br>
-
-<b>Engineering focus</b>
-
+<h3><a href="https://github.com/Yash-200608/UDCS">UDCS</a></h3>
+<strong>University Distributed Compute System</strong>
+<p>Turns idle lab PCs into a shared CPU and GPU pool for researchers. <b>The person at the keyboard always comes first.</b></p>
+<img src="https://img.shields.io/badge/Python-FastAPI%20%7C%20PostgreSQL-17409F?style=flat-square&labelColor=123484" alt="Python, FastAPI, PostgreSQL">
+<img src="https://img.shields.io/badge/Status-working%20on%20one%20PC-FFD447?style=flat-square&labelColor=123484" alt="Status: working on one PC">
+<p><code>Submit → Schedule → Pull → Sandbox → Verify</code></p>
 <ul>
-<li>Session ownership + per-session actors</li>
-<li>Persistent / episodic / vector memory</li>
-<li>Typed service boundaries</li>
-<li>Capability registry + deterministic dispatch</li>
-<li>Approval gates + safety policies</li>
-<li>Correlation IDs + observability</li>
-<li>Regression / compatibility testing</li>
+<li>Pull-based scheduler with leases and requeue</li>
+<li>Governor that pauses or evicts work for local users</li>
+<li>AppContainer and Job Object isolation</li>
+<li>Checkpoints that move a job between PCs</li>
+<li>Task arrays and all-or-nothing gang jobs</li>
+<li>Results verified by hash before download</li>
 </ul>
-
-<a href="https://github.com/Yash-200608/Brain">View repository →</a>
-
+<a href="https://github.com/Yash-200608/UDCS">View repository →</a>
 </td>
 <td width="50%" valign="top">
 
-<h2>🔬 <a href="https://github.com/Yash-200608/Minitorch">MiniTorch</a></h2>
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123484","primaryTextColor":"#F2F6FF","primaryBorderColor":"#B4C8F8","lineColor":"#6E93E8","textColor":"#F2F6FF","edgeLabelBackground":"#17409F","fontSize":"18px"}}}%%
+flowchart LR
+C[Circuit] --> K[GPU kernels]:::hot
+K --> S[Samples]
+K --> E[Expectations]
+Q[Qiskit] <--> C
+classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
+```
 
-<strong>Glass-Box Deep Learning Infrastructure</strong>
-
-A deep-learning framework built from first principles so tensors, graphs, gradients and optimization stay <b>inspectable</b>.
-
-<img src="https://img.shields.io/badge/Architecture-From--Scratch%20ML-7c3aed?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-Autodiff%20%7C%20Quantization%20%7C%20Profiling-0f172a?style=flat-square"/>
-
-<br><br>
-
-<b>Engineering focus</b>
-
+<h3><a href="https://github.com/Yash-200608/gpu-quantum-sim">qsim</a></h3>
+<strong>GPU Quantum Circuit Simulator</strong>
+<p>A state-vector simulator with gate kernels written from scratch on CUDA tensors. <b>Over 2× faster than Qiskit Aer on a 29-qubit QFT.</b></p>
+<img src="https://img.shields.io/badge/Python-PyTorch%20%7C%20CUDA-17409F?style=flat-square&labelColor=123484" alt="Python, PyTorch, CUDA">
+<img src="https://img.shields.io/badge/Status-benchmarked-FFD447?style=flat-square&labelColor=123484" alt="Status: benchmarked">
+<p><code>Circuit → Kernels → State → Sample / Expect</code></p>
 <ul>
-<li>Tensor + DAG + reverse-mode autograd</li>
-<li>Topological graph algorithms</li>
-<li>SGD / Adam + training engine</li>
-<li>Graph verification + optimization</li>
-<li>Quantization + compression</li>
-<li>Mixed precision + profiling</li>
-<li>Experiment Lab + diagnostics</li>
-<li>CI + architecture + security documentation</li>
+<li>29 qubits on a 12 GB GPU</li>
+<li>Own kernels for one-qubit, two-qubit, controlled, diagonal and swap gates</li>
+<li>Random circuits checked against Qiskit</li>
+<li>Refuses circuits that won't fit in memory</li>
+<li>Converts to and from Qiskit</li>
+<li>That lead is in single precision; Aer wins on GHZ and in double precision</li>
 </ul>
+<a href="https://github.com/Yash-200608/gpu-quantum-sim">View repository →</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123484","primaryTextColor":"#F2F6FF","primaryBorderColor":"#B4C8F8","lineColor":"#6E93E8","textColor":"#F2F6FF","edgeLabelBackground":"#17409F","fontSize":"18px"}}}%%
+flowchart LR
+X[x] --> M((×))
+W[w] --> M
+M <-->|values, gradients| R[ReLU]
+R <--> L[Loss]:::hot
+classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
+```
+
+<h3><a href="https://github.com/Yash-200608/Minitorch">MiniTorch</a></h3>
+<strong>Glass-Box Deep Learning Framework</strong>
+<p>Autograd, training and compression built from first principles on NumPy, so <b>every gradient can be inspected.</b></p>
+<img src="https://img.shields.io/badge/Python-NumPy-17409F?style=flat-square&labelColor=123484" alt="Python, NumPy">
+<img src="https://img.shields.io/badge/Status-core%20complete-FFD447?style=flat-square&labelColor=123484" alt="Status: core complete">
+<p><code>Tensor → Graph → Backward → Explain → Compress</code></p>
+<ul>
+<li>Reverse-mode autograd with gradient checks</li>
+<li>SGD, Adam, trainer and checkpoints</li>
+<li>Tools that trace where a gradient came from</li>
+<li>Uniform, codebook and mixed-precision quantization</li>
+<li>Quantization-aware training (experimental)</li>
+<li>Experiment Lab for same-seed comparisons</li>
+</ul>
 <a href="https://github.com/Yash-200608/Minitorch">View repository →</a>
+</td>
+<td width="50%" valign="top">
 
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123484","primaryTextColor":"#F2F6FF","primaryBorderColor":"#B4C8F8","lineColor":"#6E93E8","textColor":"#F2F6FF","edgeLabelBackground":"#17409F","fontSize":"18px"}}}%%
+flowchart LR
+B[Brain]:::hot <-->|signed MQTT| J[Jarvis]
+J --> P[PC]
+J --> H[Phone]
+J --> A[Arduino]
+classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
+```
+
+<h3><a href="https://github.com/Yash-200608/Brain">Brain</a> + <a href="https://github.com/Yash-200608/Jarvis-2.0">Jarvis 2.0</a></h3>
+<strong>Local-First Assistant, Split in Two</strong>
+<p>Brain remembers, plans and gives permission. Jarvis is the voice and hands. <b>Risky actions wait for separate approval.</b></p>
+<img src="https://img.shields.io/badge/Python-FastAPI%20%7C%20Ollama%20%7C%20MQTT-17409F?style=flat-square&labelColor=123484" alt="Python, FastAPI, Ollama, MQTT">
+<img src="https://img.shields.io/badge/Status-in%20development-FFD447?style=flat-square&labelColor=123484" alt="Status: in development">
+<p><code>Understand → Plan → Retrieve → Reason → Act → Learn</code></p>
+<ul>
+<li>Vector, structured, episodic and graph memory</li>
+<li>Planner, executor, research and critic agents</li>
+<li>Separate approver keys for risky actions</li>
+<li>Signed messages between Brain and devices</li>
+<li>Wake word, PC control and phone control</li>
+<li>Jarvis extends Microsoft's <a href="https://github.com/microsoft/JARVIS">HuggingGPT</a></li>
+</ul>
+<a href="https://github.com/Yash-200608/Brain">View repository →</a>
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-<h2>🎙️ <a href="https://github.com/Yash-200608/Voice-Cloning">Voice-Cloning</a></h2>
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123484","primaryTextColor":"#F2F6FF","primaryBorderColor":"#B4C8F8","lineColor":"#6E93E8","textColor":"#F2F6FF","edgeLabelBackground":"#17409F","fontSize":"18px"}}}%%
+flowchart LR
+I[Incident report] --> F[Facts + quotes]
+F --> H[Hypotheses]
+H --> P[Person decides]:::hot
+classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
+```
 
-<strong>Persistent Voice Identity & Real-Time Voice Runtime</strong>
-
-A layered voice system covering <b>identity, expression, context, memory and runtime behavior</b>.
-
-<img src="https://img.shields.io/badge/Architecture-Voice%20Runtime-ec4899?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-Identity%20%7C%20Memory%20%7C%20Realtime-0f172a?style=flat-square"/>
-
-<br><br>
-
-<code>Identity → Expression → Context → Memory → Runtime → Renderer</code>
-
-<br><br>
-
+<h3><a href="https://github.com/Yash-200608/rca-copilot">RCA Copilot</a></h3>
+<strong>AI-Assisted Root Cause Analysis</strong>
+<p>Turns a drug-manufacturing incident report into a draft investigation, with <b>each value checked against a quote in the source.</b></p>
+<img src="https://img.shields.io/badge/LangGraph-FastAPI%20%7C%20React-17409F?style=flat-square&labelColor=123484" alt="LangGraph, FastAPI, React">
+<img src="https://img.shields.io/badge/Status-prototype-FFD447?style=flat-square&labelColor=123484" alt="Status: prototype">
+<p><code>Report → Extract → Ground → Hypothesise → Review</code></p>
 <ul>
-<li>Versioned voice identities</li>
-<li>Speaker embedding persistence</li>
-<li>Context-aware rendering</li>
-<li>Pronunciation / style memory</li>
-<li>TTFA / TTFP / RTF metrics</li>
-<li>Fake renderer/model harness</li>
-<li>Chunked generation + buffered playback</li>
+<li>5 Whys, fishbone and corrective actions</li>
+<li>Evidence for and against each hypothesis</li>
+<li>Limits checked in code, not by the model</li>
+<li>Search for similar past investigations</li>
+<li>AI never overwrites a human edit</li>
+<li>Only a person can confirm a cause</li>
 </ul>
-
-<a href="https://github.com/Yash-200608/Voice-Cloning">View repository →</a>
-
+<a href="https://github.com/Yash-200608/rca-copilot">View repository →</a>
 </td>
 <td width="50%" valign="top">
 
-<h2>🌲 <a href="https://github.com/Yash-200608/AEIOS">AEIOS</a></h2>
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123484","primaryTextColor":"#F2F6FF","primaryBorderColor":"#B4C8F8","lineColor":"#6E93E8","textColor":"#F2F6FF","edgeLabelBackground":"#17409F","fontSize":"18px"}}}%%
+flowchart LR
+A[Sensor node] -->|LoRa| G[Gateway]:::hot
+B[Sensor node] -->|LoRa| G
+G --> D[Dashboard]
+classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
+```
 
-<strong>Distributed Cyber-Physical Environmental Intelligence</strong>
-
-A systems project designed around <b>edge intelligence, unreliable connectivity, power constraints and autonomous operation</b>.
-
-<img src="https://img.shields.io/badge/Architecture-Cyber--Physical-16a34a?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-Edge%20%7C%20LoRa%20%7C%20Firmware-0f172a?style=flat-square"/>
-
-<br><br>
-
+<h3><a href="https://github.com/Yash-200608/AEIOS">AEIOS</a></h3>
+<strong>Environmental Intelligence for Remote Places</strong>
+<p>Air and climate sensing for forests and mountains, designed for <b>solar power and no internet.</b> Built with <a href="https://github.com/Rao-Piyush-Yadav">Rao Piyush Yadav</a>.</p>
+<img src="https://img.shields.io/badge/ESP--IDF-LoRa%20%7C%20TypeScript-17409F?style=flat-square&labelColor=123484" alt="ESP-IDF, LoRa, TypeScript">
+<img src="https://img.shields.io/badge/Status-in%20development-FFD447?style=flat-square&labelColor=123484" alt="Status: in development">
+<p><code>Sense → Transmit → Ingest → Detect → Display</code></p>
 <ul>
-<li>Hierarchical edge intelligence</li>
-<li>Offline-first operation</li>
-<li>LoRa communication + frozen protocols</li>
-<li>Firmware / HAL / driver isolation</li>
-<li>Requirements traceability</li>
-<li>Verification + validation</li>
-<li>ADR-driven architecture</li>
-<li>Hardware-independent simulation</li>
+<li>ESP-IDF firmware with host-side tests</li>
+<li>Own binary radio protocol, frozen at v1</li>
+<li>Edge gateway with local storage</li>
+<li>Simulator that needs no hardware</li>
+<li>Web dashboard for operators</li>
+<li>Requirements traced through to tests</li>
 </ul>
-
 <a href="https://github.com/Yash-200608/AEIOS">View repository →</a>
-
 </td>
 </tr>
 </table>
 
-</div>
+## 📏 What I measured
 
-🧩 More Engineering Work
+I publish the result even when my idea loses.
 
-<div align="center">
+| Question | Result |
+|---|---|
+| [Can my own GPU kernels compete with Qiskit Aer?](https://github.com/Yash-200608/gpu-quantum-sim) | **Yes, on some circuits.** A 29-qubit QFT took 5.70 s, against 13.23 s for Aer on the same GPU. Aer won on GHZ circuits. |
+| [Can a local 7B model judge whether a claim is supported?](https://github.com/Yash-200608/llm-eval) | **Not well enough.** Kappa was 0.48 and my bar was 0.60. RAGAS and DeepEval missed it too. |
+| [Does a graph neural network beat boosted trees at finding money mules?](https://github.com/Yash-200608/mule-rings) | **No.** LightGBM with rules reached 0.58 PR-AUC. The GNN reached 0.32. |
+| [How far does fine-tuning beat TF-IDF on multilingual reviews?](https://github.com/Yash-200608/review-sentiment) | **By 0.028 macro-F1.** XLM-RoBERTa scored 0.929 on 71,032 test reviews. |
+| [Does CLIP find images that share objects with the query?](https://github.com/Yash-200608/image-search) | **Usually.** Precision@10 was 0.81 with the "person" category left out. Random picks got 0.09. |
+| [Do clusters of insider buying predict returns?](https://github.com/Yash-200608/insider-radar) | **Only briefly.** Returns stood out from placebo dates over one session, but not over 60. |
+| [Can public data flag shipping disruption early?](https://github.com/Yash-200608/argos-atlas) | **Partly.** In one backtest, a watch came 2 days before the Red Sea attacks. The full warning came 37 days after. |
+
+<a name="demos"></a>
+
+## ▶️ Live demos
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<h3>💳 Subscription Billing</h3>
-<p>Modular SaaS billing backend separating subscription and payment concerns from the main application.</p>
-<code>TypeScript</code> <code>Redis</code> <code>BullMQ</code> <code>MongoDB</code>
+<h3>SplitGoa</h3>
+<p>Type "Rahul paid twelve hundred for dinner, Aman owes 300" and see who owes whom.</p>
+<code>JavaScript</code> <code>No dependencies</code>
 <br><br>
-<a href="https://github.com/Yash-200608/-Subscription-Billing-Service">Explore →</a>
+<a href="https://yash-200608.github.io/SplitGoa/"><b>Open the app →</b></a><br>
+<a href="https://github.com/Yash-200608/SplitGoa">View code</a>
 </td>
 <td width="33%" valign="top">
-<h3>🦷 DENTOVISION</h3>
-<p>AI-assisted dental radiograph analysis platform combining computer vision with a service-oriented backend.</p>
-<code>FastAPI</code> <code>YOLO</code> <code>DICOM</code> <code>Docker</code>
+<h3>PERRY</h3>
+<p>Turns lab reports and prescriptions into a health timeline you can question in 13 languages. The demo uses synthetic data and no live model.</p>
+<code>Ollama</code> <code>FHIR</code> <code>Streamlit</code>
 <br><br>
-<a href="https://github.com/Yash-200608/DENTOVISION">Explore →</a>
+<a href="https://bytexl-dkbehxqvatgepvl9agprgv.streamlit.app/"><b>Open the app →</b></a><br>
+<a href="https://github.com/Yash-200608/ByteXL">View code</a>
 </td>
 <td width="33%" valign="top">
-<h3>🦾 Mobility Assistant</h3>
-<p>Edge-oriented rehabilitation platform combining vision, IMU telemetry, sensor fusion and voice interaction.</p>
-<code>OpenCV</code> <code>YOLOv8</code> <code>IMU</code> <code>Arduino</code>
+<h3>Knowledge Database</h3>
+<p>A searchable knowledge base with live statistics, built with <a href="https://github.com/Amanrao301106">Aman</a>.</p>
+<code>React</code> <code>Flask</code> <code>MySQL</code>
 <br><br>
-<a href="https://github.com/Yash-200608/mobility-assistant">Explore →</a>
+<a href="https://universal-knowledge-database.vercel.app"><b>Open the app →</b></a><br>
+<a href="https://github.com/Yash-200608/Universal-Knowledge-Database">View code</a>
 </td>
 </tr>
 </table>
 
-</div>
-
-⚙️ How I Engineer
-
-<div align="center">
+## 🛠️ More engineering work
 
 <table>
 <tr>
-<td align="center" width="16%"><b>01</b><br><br>Policy<br>≠<br>Mechanism</td>
-<td align="center" width="16%"><b>02</b><br><br>Explicit<br>Contracts</td>
-<td align="center" width="16%"><b>03</b><br><br>Replaceable<br>Dependencies</td>
-<td align="center" width="16%"><b>04</b><br><br>Measured<br>Behavior</td>
-<td align="center" width="16%"><b>05</b><br><br>Migration<br>Discipline</td>
-<td align="center" width="20%"><b>06</b><br><br>System<br>Thinking</td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Yash-200608/GeoConstraint">GeoConstraint</a></h3>
+<p>A 3D geometry library and constraint solver, the kind of maths behind CAD sketches.</p>
+<code>C++20</code> <code>Eigen</code> <code>CMake</code>
+</td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Yash-200608/mobility-assistant">Mobility Assistant</a></h3>
+<p>Gait analysis, fall detection and spoken obstacle alerts from a camera and an IMU.</p>
+<code>MediaPipe</code> <code>YOLOv8</code> <code>Arduino</code>
+</td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Yash-200608/Voice-Cloning">Voice Cloning</a></h3>
+<p>Offline voice identities that remember pronunciation, style and context.</p>
+<code>Chatterbox</code> <code>Resemblyzer</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Yash-200608/HRM">HRM</a> + <a href="https://github.com/Yash-200608/-Subscription-Billing-Service">Billing</a></h3>
+<p>A multi-tenant HR platform, with subscriptions and invoices kept in their own service.</p>
+<code>TypeScript</code> <code>MongoDB</code> <code>Redis</code>
+</td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Yash-200608/robot-agent-reliability-lab">Agent Reliability Lab</a></h3>
+<p>288 simulated robot tasks that test whether an agent picks the right tool and stays safe.</p>
+<code>Python</code> <code>MCP</code> <code>Statistics</code>
+</td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Yash-200608/TigerGraph-Agentic-Fraud-Investigation">Fraud Investigator</a></h3>
+<p>An agent that investigates fraud cases using only approved graph queries.</p>
+<code>TigerGraph</code> <code>GraphRAG</code> <code>MCP</code>
+</td>
 </tr>
 </table>
 
-</div>
-
-A successful prototype answers “can it work?”
-
-A good system answers:
-
-Can it work?
-Can it be tested?
-Can it be measured?
-Can it fail safely?
-Can it be deployed?
-Can it be maintained?
-Can it be replaced?
-
-🛠️ Technical Toolkit
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,typescript,javascript,git,github,linux,docker,mongodb,redis,nodejs,fastapi,pytorch,opencv&perline=8" alt="Technology stack"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/AI%20Systems-Memory%20%7C%20Agents%20%7C%20RAG-2563eb?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ML%20Systems-Autodiff%20%7C%20Quantization%20%7C%20Profiling-7c3aed?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Edge%20Systems-MQTT%20%7C%20LoRa%20%7C%20Embedded-16a34a?style=for-the-badge"/>
-
+<details>
+<summary><b>Smaller and earlier projects</b></summary>
 <br>
 
-<code>Python</code> <code>C</code> <code>C++</code> <code>TypeScript</code> <code>JavaScript</code>
-<code>PyTorch</code> <code>NumPy</code> <code>FastAPI</code> <code>Node.js</code> <code>Express</code>
-<code>Docker</code> <code>MQTT</code> <code>Ollama</code> <code>ChromaDB</code> <code>SQLite</code>
-<code>MongoDB</code> <code>Redis</code> <code>BullMQ</code> <code>OpenCV</code> <code>MediaPipe</code>
-<code>YOLOv8</code> <code>ESP-IDF</code> <code>Arduino</code> <code>LoRa</code> <code>GitHub Actions</code>
+- [DENTOVISION](https://github.com/Yash-200608/DENTOVISION): finds caries and periapical lesions in dental X-rays. Research prototype, not for clinical use.
+- [Physio](https://github.com/Yash-200608/Physio): a posture monitor that runs entirely on your machine
+- [AI Code Reviewer](https://github.com/Yash-200608/AI_Code_Reviewer): rule-based Python review using the syntax tree
+- [Python Keylogger](https://github.com/Yash-200608/Python-keylogger): an educational tool that asks for consent and runs visibly
+- [C Mini Projects](https://github.com/Yash-200608/C-language-mini-projects): my first college programs
 
-</div>
+</details>
 
-📊 GitHub Activity
+## ⚙️ How I engineer
+
+<table>
+<tr>
+<td width="33%" valign="top"><h3>Fail closed</h3>Brain refuses every protected request until its keys are set.</td>
+<td width="33%" valign="top"><h3>Keep people in charge</h3>RCA Copilot suggests causes. Only a person can confirm one.</td>
+<td width="33%" valign="top"><h3>Set the bar first</h3>My LLM judge gets one run on its test data, against a fixed pass mark.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><h3>Beat a baseline</h3>qsim is timed against Qiskit Aer. Image search is scored against random.</td>
+<td width="33%" valign="top"><h3>Separate ownership</h3>HRM never reads billing data. It asks the billing service.</td>
+<td width="33%" valign="top"><h3>State the limits</h3>UDCS lists what is built, what is tested and what is still open.</td>
+</tr>
+</table>
+
+## 🧰 Technical toolkit
+
+| Area | Also working with |
+|---|---|
+| **ML and vision** | Transformers · LightGBM · FAISS · CLIP · YOLOv8 · MediaPipe |
+| **LLM systems** | Ollama · LangGraph · MCP · GraphRAG · RAGAS |
+| **Edge and devices** | ESP-IDF · LoRa · MQTT · IMU sensors |
+| **Data** | TigerGraph · DuckDB · SQLite · BullMQ |
 
 <div align="center">
 
-<a href="https://github.com/Yash-200608">
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Yash-200608&theme=github_dark" alt="GitHub statistics"/>
-</a>
-<a href="https://github.com/Yash-200608">
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yash-200608&theme=github_dark&exclude=HTML,CSS,Jupyter%20Notebook" alt="Top languages"/>
-</a>
-
-<br><br>
-
-<a href="https://github.com/Yash-200608">
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yash-200608&theme=github_dark" alt="GitHub activity"/>
-</a>
+<img src="https://skillicons.dev/icons?i=python,cpp,c,ts,js,pytorch,opencv,fastapi,flask,nodejs,react,postgres,mysql,mongodb,redis,docker,arduino,cmake,githubactions,git&perline=10" alt="Python, C++, C, TypeScript, JavaScript, PyTorch, OpenCV, FastAPI, Flask, Node.js, React, PostgreSQL, MySQL, MongoDB, Redis, Docker, Arduino, CMake, GitHub Actions, Git">
 
 </div>
 
-The cards above are generated from your public GitHub activity. The “Top Languages” card reflects repository language composition rather than programming skill level.
-
-🎓 Experience & Learning
+## 📊 GitHub activity
 
 <div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yash-200608&theme=github_dark"><img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yash-200608&theme=github" alt="Contributions over the last year"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yash-200608&theme=github_dark&exclude=HTML%2CCSS"><img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yash-200608&theme=github&exclude=HTML%2CCSS" alt="Languages by repository"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Yash-200608&theme=github_dark&exclude=HTML%2CCSS"><img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Yash-200608&theme=github&exclude=HTML%2CCSS" alt="Languages by commit"></picture>
+
+</div>
+
+## 🎓 Experience and learning
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-Education
-
-B.Tech — Computer Science & Engineering (AI/ML)
-
-🏆 100% Merit Scholarship Recipient
-
-Certifications
-
-AI-900 · AZ-900
-
-Deloitte Data Analytics Job Simulation
-
-Investment Banking Job Simulation — Forage
-
+<h3>Education</h3>
+<b>B.Tech, Computer Science and Engineering (AI/ML)</b><br>
+SGT University · 100% merit scholarship
+<h3>Certifications</h3>
+Microsoft Azure AI Fundamentals (AI-900)<br>
+Microsoft Azure Fundamentals (AZ-900)<br>
+Deloitte Data Analytics Job Simulation<br>
+Investment Banking Job Simulation, Forage
+<br><br>
 </td>
 <td width="50%" valign="top">
-
-Engineering Contributions
-
-Colado
-
-Frontend and AI-oriented product engineering, including context retention and LLM workflow improvements.
-
-SGT Navigator
-
-Backend engineering involving APIs, authentication, database operations and university-focused workflows.
-
+<h3>Engineering contributions</h3>
+<b>Colado</b><br>
+Frontend and AI product work, including context retention and LLM workflows.
+<br><br>
+<b>SGT Navigator</b><br>
+Backend work on APIs, authentication, databases and university workflows.
 </td>
 </tr>
 </table>
 
-</div>
+## 🧭 Where I'm heading
 
-🧭 Current Direction
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123484","primaryTextColor":"#F2F6FF","primaryBorderColor":"#B4C8F8","lineColor":"#6E93E8","textColor":"#F2F6FF","edgeLabelBackground":"#17409F","fontSize":"18px"}}}%%
+flowchart LR
+A([Remember]) --> B([Reason]) --> C([Perceive]) --> D([Plan]) --> E([Act]) --> F([Adapt]):::hot
+classDef hot fill:#FFD447,stroke:#FFD447,color:#123484
+```
 
-<div align="center">
+I want to build systems that can do all six reliably in the real world. The next steps:
 
-From AI Capability → AI System
-
-Prototype
-↓
-Domain Model
-↓
-Architecture
-↓
-Tests & Simulation
-↓
-Observability
-↓
-Deployment
-↓
-Maintenance
-↓
-Retirement / Replacement
-
-</div>
-
-The long-term goal is to build systems that can:
+| Project | Next test |
+|---|---|
+| **UDCS** | Run one training job across two physical PCs and measure the speedup |
+| **qsim** | Gate fusion, faster double precision, then 30 qubits |
+| **Argos Atlas** | A full week of live monitoring without supervision |
+| **Agent Reliability Lab** | The first runs with a live LLM |
 
 <div align="center">
+<br>
 
-REMEMBER → REASON → PERCEIVE → PLAN → ACT → ADAPT
+**Let's build something real.**
 
-</div>
-
-and do so reliably in the real world.
-
-🎯 What I'm Exploring
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/AI%20Architecture-Cognitive%20Systems-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Agents-Memory%20%7C%20Planning-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ML%20Infrastructure-Autodiff%20%7C%20Compression-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Voice%20AI-Identity%20%7C%20Realtime-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Computer%20Vision-Perception%20%7C%20Fusion-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Edge%20AI-Embedded%20%7C%20Offline-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Distributed%20Systems-Devices%20%7C%20Protocols-111827?style=for-the-badge"/>
-
-</div>
-
-✦ A Few Things I Care About
-
-<div align="center">
-
-Correctness > Hype   ·   Architecture > Glue Code   ·   Measurement > Claims
-
-Interfaces > Coupling   ·   Reproducibility > “Works on my machine”   ·   Systems > Isolated Models
-
-</div>
-
-<div align="center">
-
-Let's Build Something Real.
-
-<a href="mailto:yashkadyan2008@gmail.com">
-<img src="https://img.shields.io/badge/Email-yashkadyan2008%40gmail.com-334155?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/yash-choudhary-a0a070381/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<br><br>
-
-<sub>Building systems that are inspectable, measurable and useful.</sub>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e293b,100:0f172a&height=110&section=footer" width="100%" alt="Footer"/>
+<a href="mailto:yashkadyan2008@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/yash-choudhary-a0a070381/">LinkedIn</a>
 
 </div>
