@@ -6,56 +6,19 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a%2C50:1e293b%2C100:2563eb&height=210&section=header&text=Yash%20Choudhary&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20Infrastructure%20%7C%20Edge%20%26amp%3B%20Distributed%20Systems&descAlignY=64&descSize=18" width="100%" alt="Yash Choudhary"/>
 </picture>
 
-# Yash Choudhary
-
-I build AI systems, not just AI models.
-
-Memory · Reasoning · Voice · Vision · Distributed Runtimes · Edge Systems
-
 <br>
 
-
-
-
-
-<br><br>
+<h3>I build AI systems, not just AI models.</h3>
 
 </div>
 
-🧠 What I Build
+A model can answer a question. It can't remember you, share a computer politely or tell you when it's wrong. Those missing parts are what I work on, and this page is the story of how I got there.
 
-<div align="center">
+## 🌱 It started with C
 
-<table>
-<tr>
-<td width="25%" align="center">
-<h3>🧠 Cognitive AI</h3>
-<sub>Memory · Retrieval · Planning · Agents · Tool Use</sub>
-</td>
-<td width="25%" align="center">
-<h3>🔬 ML Systems</h3>
-<sub>Autodiff · Training · Quantization · Profiling</sub>
-</td>
-<td width="25%" align="center">
-<h3>🎙️ Multimodal AI</h3>
-<sub>Voice · Vision · Context · Audio Runtime</sub>
-</td>
-<td width="25%" align="center">
-<h3>🌐 Edge & Distributed</h3>
-<sub>MQTT · Embedded · Sensor Fusion · Cyber-Physical</sub>
-</td>
-</tr>
-</table>
+My first repository here was a set of [console games and small programs in C](https://github.com/Yash-200608/C-language-mini-projects). Next came tools that looked at other things: a [code reviewer](https://github.com/Yash-200608/AI_Code_Reviewer) that reads Python's syntax tree, and a [keylogger](https://github.com/Yash-200608/Python-keylogger) that asks for consent and stays visible, built to learn how they work.
 
-</div>
-
-I am interested in turning individual AI capabilities into coherent, testable and deployable systems.
-
-My work increasingly lives at the layers between a model and the real world: memory, orchestration, service boundaries, device communication, simulation, observability and safety.
-
-Models are components. Systems are the product.
-
-🚀 Selected Engineering Work
+## 🎙️ Then came software that could see and speak
 
 <div align="center">
 
@@ -63,33 +26,108 @@ Models are components. Systems are the product.
 <tr>
 <td width="50%" valign="top">
 
-<h2>🧠 <a href="https://github.com/Yash-200608/Brain">Brain</a></h2>
+<h3>🦾 <a href="https://github.com/Yash-200608/Jarvis-2.0">Jarvis 2.0</a></h3>
 
-<strong>Cognitive Runtime for AI Systems</strong>
+<strong>The Voice and Hands</strong>
 
-A distributed cognitive architecture focused on <b>memory, planning, reasoning, execution and device orchestration</b>.
+An assistant you talk to, which then <b>does the thing</b> on your PC or phone. It extends Microsoft's <a href="https://github.com/microsoft/JARVIS">HuggingGPT</a>.
 
-<img src="https://img.shields.io/badge/Architecture-Cognitive%20Runtime-2563eb?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-Memory%20%7C%20Agents%20%7C%20Execution-0f172a?style=flat-square"/>
+<img src="https://img.shields.io/badge/Architecture-Voice%20Assistant-d97706?style=flat-square" alt="Architecture: Voice Assistant"/>
+<img src="https://img.shields.io/badge/Built%20with-Python%20%7C%20MQTT%20%7C%20ADB-0f172a?style=flat-square" alt="Built with Python | MQTT | ADB"/>
 
+<code>Wake → Listen → Understand → Act</code>
+
+<ul>
+<li>Wakes to “Hey Jarvis”</li>
+<li>Clicks and types on the PC</li>
+<li>Sends texts and makes calls</li>
+<li>Talks to an Arduino</li>
+</ul>
+
+<a href="https://github.com/Yash-200608/Jarvis-2.0">View repository →</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🎙️ <a href="https://github.com/Yash-200608/Voice-Cloning">Voice-Cloning</a></h3>
+
+<strong>Persistent Voice Identity</strong>
+
+An offline app where a voice is more than a sound file. It <b>keeps its own style and pronunciation</b> over time.
+
+<img src="https://img.shields.io/badge/Architecture-Voice%20Runtime-ec4899?style=flat-square" alt="Architecture: Voice Runtime"/>
+<img src="https://img.shields.io/badge/Built%20with-Chatterbox%20%7C%20Resemblyzer-0f172a?style=flat-square" alt="Built with Chatterbox | Resemblyzer"/>
+
+<code>Identity → Expression → Context → Memory → Speech</code>
+
+<ul>
+<li>Versioned voice profiles</li>
+<li>Delivery that suits the situation</li>
+<li>Playback starts before generation ends</li>
+<li>Latency measured on every run</li>
+</ul>
+
+<a href="https://github.com/Yash-200608/Voice-Cloning">View repository →</a>
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3>🚶 Mobility Assistant</h3>
+<p>Watches how someone walks, detects falls and speaks up about obstacles.</p>
+<code>MediaPipe</code> <code>YOLOv8</code> <code>Arduino</code>
 <br><br>
+<a href="https://github.com/Yash-200608/mobility-assistant">Explore →</a>
+</td>
+<td width="33%" valign="top">
+<h3>🦷 DENTOVISION</h3>
+<p>Marks possible decay and root-tip lesions on dental X-rays. A research prototype.</p>
+<code>YOLOv8</code> <code>DICOM</code> <code>FastAPI</code>
+<br><br>
+<a href="https://github.com/Yash-200608/DENTOVISION">Explore →</a>
+</td>
+<td width="33%" valign="top">
+<h3>🧍 Physio</h3>
+<p>Tells you when you slouch. The video never leaves your computer.</p>
+<code>MediaPipe</code> <code>OpenCV</code>
+<br><br>
+<a href="https://github.com/Yash-200608/Physio">Explore →</a>
+</td>
+</tr>
+</table>
 
-<b>Core pipeline</b>
+</div>
+
+## 🧠 Senses weren't enough. It needed a mind.
+
+Jarvis could act, but something had to remember, plan and sometimes say no. That became Brain. MiniTorch goes one level deeper, into how a model learns in the first place.
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🧠 <a href="https://github.com/Yash-200608/Brain">Brain</a></h3>
+
+<strong>Cognitive Runtime</strong>
+
+The half that <b>remembers, plans and gives permission</b>. Jarvis asks, Brain decides.
+
+<img src="https://img.shields.io/badge/Architecture-Cognitive%20Runtime-2563eb?style=flat-square" alt="Architecture: Cognitive Runtime"/>
+<img src="https://img.shields.io/badge/Built%20with-FastAPI%20%7C%20Ollama%20%7C%20MQTT-0f172a?style=flat-square" alt="Built with FastAPI | Ollama | MQTT"/>
 
 <code>Understand → Plan → Retrieve → Reason → Act → Learn</code>
 
-<br><br>
-
-<b>Engineering focus</b>
-
 <ul>
-<li>Session ownership + per-session actors</li>
-<li>Persistent / episodic / vector memory</li>
-<li>Typed service boundaries</li>
-<li>Capability registry + deterministic dispatch</li>
-<li>Approval gates + safety policies</li>
-<li>Correlation IDs + observability</li>
-<li>Regression / compatibility testing</li>
+<li>One owner for each conversation</li>
+<li>Episodic, vector and graph memory</li>
+<li>Risky actions wait for a separate approver</li>
+<li>Refuses requests until its keys are set</li>
+<li>Every step can be traced</li>
 </ul>
 
 <a href="https://github.com/Yash-200608/Brain">View repository →</a>
@@ -97,217 +135,258 @@ A distributed cognitive architecture focused on <b>memory, planning, reasoning, 
 </td>
 <td width="50%" valign="top">
 
-<h2>🔬 <a href="https://github.com/Yash-200608/Minitorch">MiniTorch</a></h2>
+<h3>🔬 <a href="https://github.com/Yash-200608/Minitorch">MiniTorch</a></h3>
 
-<strong>Glass-Box Deep Learning Infrastructure</strong>
+<strong>Glass-Box Deep Learning</strong>
 
-A deep-learning framework built from first principles so tensors, graphs, gradients and optimization stay <b>inspectable</b>.
+A deep-learning framework written from scratch, so <b>every gradient can be inspected</b>.
 
-<img src="https://img.shields.io/badge/Architecture-From--Scratch%20ML-7c3aed?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-Autodiff%20%7C%20Quantization%20%7C%20Profiling-0f172a?style=flat-square"/>
+<img src="https://img.shields.io/badge/Architecture-From--Scratch%20ML-7c3aed?style=flat-square" alt="Architecture: From-Scratch ML"/>
+<img src="https://img.shields.io/badge/Built%20with-Python%20%7C%20NumPy-0f172a?style=flat-square" alt="Built with Python | NumPy"/>
 
-<br><br>
-
-<b>Engineering focus</b>
+<code>Tensor → Graph → Backward → Explain → Compress</code>
 
 <ul>
-<li>Tensor + DAG + reverse-mode autograd</li>
-<li>Topological graph algorithms</li>
-<li>SGD / Adam + training engine</li>
-<li>Graph verification + optimization</li>
-<li>Quantization + compression</li>
-<li>Mixed precision + profiling</li>
-<li>Experiment Lab + diagnostics</li>
-<li>CI + architecture + security documentation</li>
+<li>Automatic differentiation</li>
+<li>SGD, Adam and a training engine</li>
+<li>Tools that trace a gradient to its source</li>
+<li>Quantization and mixed precision</li>
+<li>Side-by-side experiments</li>
 </ul>
 
 <a href="https://github.com/Yash-200608/Minitorch">View repository →</a>
 
 </td>
 </tr>
+</table>
 
+</div>
+
+[GeoConstraint](https://github.com/Yash-200608/GeoConstraint) takes the same from-scratch approach to geometry: a C++20 solver for the kind of maths behind CAD sketches.
+
+## 🌍 Then it had to survive the real world
+
+On my desk, the power stays on and the computer is mine. These two projects give up both.
+
+<div align="center">
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
-<h2>🎙️ <a href="https://github.com/Yash-200608/Voice-Cloning">Voice-Cloning</a></h2>
+<h3>🌲 <a href="https://github.com/Yash-200608/AEIOS">AEIOS</a></h3>
 
-<strong>Persistent Voice Identity & Real-Time Voice Runtime</strong>
+<strong>Environmental Intelligence</strong>
 
-A layered voice system covering <b>identity, expression, context, memory and runtime behavior</b>.
+Air and climate sensing for forests and mountains, with <b>no internet and little power</b>. Built with <a href="https://github.com/Rao-Piyush-Yadav">Rao Piyush Yadav</a>.
 
-<img src="https://img.shields.io/badge/Architecture-Voice%20Runtime-ec4899?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-Identity%20%7C%20Memory%20%7C%20Realtime-0f172a?style=flat-square"/>
+<img src="https://img.shields.io/badge/Architecture-Cyber--Physical-16a34a?style=flat-square" alt="Architecture: Cyber-Physical"/>
+<img src="https://img.shields.io/badge/Built%20with-ESP--IDF%20%7C%20LoRa%20%7C%20SQLite-0f172a?style=flat-square" alt="Built with ESP-IDF | LoRa | SQLite"/>
 
-<br><br>
-
-<code>Identity → Expression → Context → Memory → Runtime → Renderer</code>
-
-<br><br>
+<code>Sense → Transmit → Store → Detect → Display</code>
 
 <ul>
-<li>Versioned voice identities</li>
-<li>Speaker embedding persistence</li>
-<li>Context-aware rendering</li>
-<li>Pronunciation / style memory</li>
-<li>TTFA / TTFP / RTF metrics</li>
-<li>Fake renderer/model harness</li>
-<li>Chunked generation + buffered playback</li>
-</ul>
-
-<a href="https://github.com/Yash-200608/Voice-Cloning">View repository →</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h2>🌲 <a href="https://github.com/Yash-200608/AEIOS">AEIOS</a></h2>
-
-<strong>Distributed Cyber-Physical Environmental Intelligence</strong>
-
-A systems project designed around <b>edge intelligence, unreliable connectivity, power constraints and autonomous operation</b>.
-
-<img src="https://img.shields.io/badge/Architecture-Cyber--Physical-16a34a?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-Edge%20%7C%20LoRa%20%7C%20Firmware-0f172a?style=flat-square"/>
-
-<br><br>
-
-<ul>
-<li>Hierarchical edge intelligence</li>
-<li>Offline-first operation</li>
-<li>LoRa communication + frozen protocols</li>
-<li>Firmware / HAL / driver isolation</li>
-<li>Requirements traceability</li>
-<li>Verification + validation</li>
-<li>ADR-driven architecture</li>
-<li>Hardware-independent simulation</li>
+<li>Its own radio protocol, frozen at v1</li>
+<li>Gateway that keeps working offline</li>
+<li>Simulator for testing without hardware</li>
+<li>Requirements traced through to tests</li>
+<li>Still in development</li>
 </ul>
 
 <a href="https://github.com/Yash-200608/AEIOS">View repository →</a>
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
-<h2>🖥️ <a href="https://github.com/Yash-200608/UDCS">UDCS</a></h2>
+<h3>🖥️ <a href="https://github.com/Yash-200608/UDCS">UDCS</a></h3>
 
-<strong>University Distributed Compute System</strong>
+<strong>University Distributed Compute</strong>
 
-Turns idle lab PCs into a shared CPU and GPU pool for researchers, where <b>the person at the keyboard always comes first</b>.
+Lends idle lab PCs to researchers, and <b>gives them back the moment someone sits down</b>.
 
-<img src="https://img.shields.io/badge/Architecture-Distributed%20Compute-ea580c?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-Scheduling%20%7C%20Isolation%20%7C%20Recovery-0f172a?style=flat-square"/>
-
-<br><br>
+<img src="https://img.shields.io/badge/Architecture-Distributed%20Compute-ea580c?style=flat-square" alt="Architecture: Distributed Compute"/>
+<img src="https://img.shields.io/badge/Built%20with-FastAPI%20%7C%20PostgreSQL%20%7C%20Windows-0f172a?style=flat-square" alt="Built with FastAPI | PostgreSQL | Windows"/>
 
 <code>Submit → Schedule → Pull → Sandbox → Verify</code>
 
-<br><br>
-
 <ul>
-<li>Pull-based agents with no open ports</li>
-<li>Leases, fencing + automatic requeue</li>
-<li>Fair-share scheduling</li>
-<li>Governor that yields to local users</li>
-<li>AppContainer + Job Object sandbox</li>
-<li>Checkpoint and resume</li>
-<li>Hash-verified results</li>
+<li>PCs fetch work and open no ports</li>
+<li>Fair sharing between researchers</li>
+<li>Each job runs in a sandbox</li>
+<li>Lost jobs return to the queue</li>
 <li>Tested on one PC so far</li>
 </ul>
 
 <a href="https://github.com/Yash-200608/UDCS">View repository →</a>
 
 </td>
-<td width="50%" valign="top">
-
-<h2>⚛️ <a href="https://github.com/Yash-200608/gpu-quantum-sim">qsim</a></h2>
-
-<strong>GPU Quantum Circuit Simulator</strong>
-
-A state-vector simulator with its own gate kernels on CUDA, <b>validated against Qiskit</b> and benchmarked against Qiskit Aer.
-
-<img src="https://img.shields.io/badge/Architecture-State%20Vector%20Engine-0891b2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-CUDA%20%7C%20Kernels%20%7C%20Benchmarks-0f172a?style=flat-square"/>
-
-<br><br>
-
-<code>Circuit → Kernels → State → Sample / Expect</code>
-
-<br><br>
-
-<ul>
-<li>29 qubits on a 12 GB GPU</li>
-<li>Controlled, diagonal + swap gate kernels</li>
-<li>Memory checks before a circuit runs</li>
-<li>Import from and export to Qiskit</li>
-<li>29-qubit QFT: 5.70 s vs 13.23 s for Aer GPU</li>
-<li>Aer is faster on GHZ + double precision</li>
-</ul>
-
-<a href="https://github.com/Yash-200608/gpu-quantum-sim">View repository →</a>
-
-</td>
 </tr>
 </table>
 
 </div>
 
-🧩 More Engineering Work
+## 🤝 And be useful to people
 
 <div align="center">
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<h3>💳 Subscription Billing</h3>
-<p>Modular SaaS billing backend separating subscription and payment concerns from the main application.</p>
-<code>TypeScript</code> <code>Redis</code> <code>BullMQ</code> <code>MongoDB</code>
+<h3>🏢 HRM</h3>
+<p>An HR platform where every company's data stays separate. Billing lives in its own service.</p>
+<code>TypeScript</code> <code>MongoDB</code>
 <br><br>
-<a href="https://github.com/Yash-200608/-Subscription-Billing-Service">Explore →</a>
+<a href="https://github.com/Yash-200608/-Subscription-Billing-Service">Billing service →</a><br><a href="https://github.com/Yash-200608/HRM">Explore →</a>
 </td>
-<td width="33%" valign="top">
-<h3>🦷 DENTOVISION</h3>
-<p>AI-assisted dental radiograph analysis platform combining computer vision with a service-oriented backend.</p>
-<code>FastAPI</code> <code>YOLO</code> <code>DICOM</code> <code>Docker</code>
-<br><br>
-<a href="https://github.com/Yash-200608/DENTOVISION">Explore →</a>
-</td>
-<td width="33%" valign="top">
-<h3>🦾 Mobility Assistant</h3>
-<p>Edge-oriented rehabilitation platform combining vision, IMU telemetry, sensor fusion and voice interaction.</p>
-<code>OpenCV</code> <code>YOLOv8</code> <code>IMU</code> <code>Arduino</code>
-<br><br>
-<a href="https://github.com/Yash-200608/mobility-assistant">Explore →</a>
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <h3>🔎 RCA Copilot</h3>
-<p>Drafts root cause investigations for drug manufacturing, checking each value against a quote in the report.</p>
-<code>LangGraph</code> <code>FastAPI</code> <code>React</code> <code>PostgreSQL</code>
+<p>Drafts drug-manufacturing investigations with quotes as evidence. Only a person can confirm a cause.</p>
+<code>LangGraph</code> <code>React</code> <code>PostgreSQL</code>
 <br><br>
 <a href="https://github.com/Yash-200608/rca-copilot">Explore →</a>
 </td>
 <td width="33%" valign="top">
-<h3>⚖️ LLM Eval</h3>
-<p>Tests whether a local 7B model can judge factual support. It scored 0.48 kappa against a 0.60 pass mark.</p>
-<code>Ollama</code> <code>RAGAS</code> <code>DeepEval</code>
+<h3>🕵️ Fraud Investigator</h3>
+<p>An agent that works fraud cases using only approved graph queries.</p>
+<code>TigerGraph</code> <code>GraphRAG</code> <code>MCP</code>
 <br><br>
-<a href="https://github.com/Yash-200608/llm-eval">Explore →</a>
+<a href="https://github.com/Yash-200608/TigerGraph-Agentic-Fraud-Investigation">Explore →</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<h3>🩺 PERRY</h3>
+<p>Turns lab reports into a health timeline, with answers in 13 languages. The demo uses made-up patients.</p>
+<code>Ollama</code> <code>FHIR</code> <code>Streamlit</code>
+<br><br>
+<a href="https://bytexl-dkbehxqvatgepvl9agprgv.streamlit.app/"><b>Try it live →</b></a> · <a href="https://github.com/Yash-200608/ByteXL">Explore →</a>
 </td>
 <td width="33%" valign="top">
-<h3>📐 GeoConstraint</h3>
-<p>3D geometry library and constraint solver, built on the kind of maths behind CAD sketches.</p>
-<code>C++20</code> <code>Eigen</code> <code>CMake</code> <code>Catch2</code>
+<h3>🌴 SplitGoa</h3>
+<p>Type “Rahul paid twelve hundred for dinner, Aman owes 300” and see who pays whom.</p>
+<code>JavaScript</code> <code>No dependencies</code>
 <br><br>
-<a href="https://github.com/Yash-200608/GeoConstraint">Explore →</a>
+<a href="https://yash-200608.github.io/SplitGoa/"><b>Try it live →</b></a> · <a href="https://github.com/Yash-200608/SplitGoa">Explore →</a>
+</td>
+<td width="33%" valign="top">
+<h3>📚 Knowledge Database</h3>
+<p>A searchable knowledge base, built with <a href="https://github.com/Amanrao301106">Aman</a>.</p>
+<code>React</code> <code>Flask</code> <code>MySQL</code>
+<br><br>
+<a href="https://universal-knowledge-database.vercel.app"><b>Try it live →</b></a> · <a href="https://github.com/Yash-200608/Universal-Knowledge-Database">Explore →</a>
 </td>
 </tr>
 </table>
 
 </div>
 
-⚙️ How I Engineer
+## 📏 Now I ask for proof
+
+Building something is half the job. My latest projects each start with a question, and I publish the answer even when I lose.
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>⚛️ <a href="https://github.com/Yash-200608/gpu-quantum-sim">qsim</a></h3>
+
+<strong>GPU Quantum Circuit Simulator</strong>
+
+<b>Can my own GPU code beat Qiskit Aer?</b> On a 29-qubit QFT, yes: 5.70 s against 13.23 s. On GHZ circuits and in double precision, no.
+
+<img src="https://img.shields.io/badge/Architecture-State%20Vector%20Engine-0891b2?style=flat-square" alt="Architecture: State Vector Engine"/>
+<img src="https://img.shields.io/badge/Built%20with-PyTorch%20%7C%20CUDA-0f172a?style=flat-square" alt="Built with PyTorch | CUDA"/>
+
+<code>Circuit → Kernels → State → Sample / Expect</code>
+
+<ul>
+<li>29 qubits on a 12 GB card</li>
+<li>Results checked against Qiskit</li>
+<li>Turns down circuits that won't fit</li>
+</ul>
+
+<a href="https://github.com/Yash-200608/gpu-quantum-sim">View repository →</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>⚖️ <a href="https://github.com/Yash-200608/llm-eval">LLM Eval</a></h3>
+
+<strong>Judging the Judge</strong>
+
+<b>Can a local 7B model tell whether a claim is supported?</b> Not well enough. It scored 0.48 kappa, and my pass mark was 0.60.
+
+<img src="https://img.shields.io/badge/Architecture-Evaluation-be123c?style=flat-square" alt="Architecture: Evaluation"/>
+<img src="https://img.shields.io/badge/Built%20with-Ollama%20%7C%20RAGAS%20%7C%20DeepEval-0f172a?style=flat-square" alt="Built with Ollama | RAGAS | DeepEval"/>
+
+<code>Label → Judge → Compare → Decide</code>
+
+<ul>
+<li>Pass mark set in advance</li>
+<li>Compared with human labels</li>
+<li>RAGAS and DeepEval missed it too</li>
+</ul>
+
+<a href="https://github.com/Yash-200608/llm-eval">View repository →</a>
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3>💸 Mule Rings</h3>
+<p>Finding money laundering in 5 million transfers. Boosted trees (0.58 PR-AUC) beat my graph network (0.32).</p>
+<code>LightGBM</code> <code>GNN</code>
+<br><br>
+<a href="https://github.com/Yash-200608/mule-rings">Explore →</a>
+</td>
+<td width="33%" valign="top">
+<h3>🖼️ Image Search</h3>
+<p>Finds photos that share objects. 81% of the top 10 were relevant, against 9% at random (ignoring people).</p>
+<code>CLIP</code> <code>FAISS</code>
+<br><br>
+<a href="https://github.com/Yash-200608/image-search">Explore →</a>
+</td>
+<td width="33%" valign="top">
+<h3>⭐ Review Sentiment</h3>
+<p>A fine-tuned multilingual model scored 0.929 F1. That's only 0.028 above a simple baseline.</p>
+<code>XLM-RoBERTa</code> <code>TF-IDF</code>
+<br><br>
+<a href="https://github.com/Yash-200608/review-sentiment">Explore →</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<h3>📈 Insider Radar</h3>
+<p>Do clusters of insider buying predict returns? For one trading session, yes. Over 60, no.</p>
+<code>Event study</code> <code>Placebo tests</code>
+<br><br>
+<a href="https://github.com/Yash-200608/insider-radar">Explore →</a>
+</td>
+<td width="33%" valign="top">
+<h3>🚢 Argos Atlas</h3>
+<p>Looks for shipping trouble in public data. In one backtest, the first alert came 2 days early and the full warning 37 days late.</p>
+<code>DuckDB</code> <code>Backtesting</code>
+<br><br>
+<a href="https://github.com/Yash-200608/argos-atlas">Explore →</a>
+</td>
+<td width="33%" valign="top">
+<h3>🤖 Agent Reliability Lab</h3>
+<p>288 simulated robot tasks. Guards cut unsafe attempts from 14 in 124 to zero. Rule-based agents only so far.</p>
+<code>Python</code> <code>MCP</code>
+<br><br>
+<a href="https://github.com/Yash-200608/robot-agent-reliability-lab">Explore →</a>
+</td>
+</tr>
+</table>
+
+</div>
+
+## ⚙️ What the journey taught me
 
 <div align="center">
 
@@ -324,41 +403,84 @@ A state-vector simulator with its own gate kernels on CUDA, <b>validated against
 
 </div>
 
-A successful prototype answers “can it work?”
-
-A good system answers:
-
-Can it work?
-Can it be tested?
-Can it be measured?
-Can it fail safely?
-Can it be deployed?
-Can it be maintained?
-Can it be replaced?
-
-🛠️ Technical Toolkit
+A successful prototype answers “can it work?” A good system can also be tested, measured, maintained and replaced, and it fails safely. So I plan for the whole life of a project:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,typescript,javascript,git,github,linux,docker,mongodb,redis,nodejs,fastapi,pytorch,opencv&perline=8" alt="Technology stack"/>
+<code>Prototype → Domain Model → Architecture → Tests & Simulation → Observability → Deployment → Maintenance → Retirement</code>
 
-<br><br>
-
-<img src="https://img.shields.io/badge/AI%20Systems-Memory%20%7C%20Agents%20%7C%20RAG-2563eb?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ML%20Systems-Autodiff%20%7C%20Quantization%20%7C%20Profiling-7c3aed?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Edge%20Systems-MQTT%20%7C%20LoRa%20%7C%20Embedded-16a34a?style=for-the-badge"/>
-
-<br>
-
-<code>Python</code> <code>C</code> <code>C++</code> <code>TypeScript</code> <code>JavaScript</code>
-<code>PyTorch</code> <code>NumPy</code> <code>FastAPI</code> <code>Node.js</code> <code>Express</code>
-<code>Docker</code> <code>MQTT</code> <code>Ollama</code> <code>ChromaDB</code> <code>SQLite</code>
-<code>MongoDB</code> <code>Redis</code> <code>BullMQ</code> <code>OpenCV</code> <code>MediaPipe</code>
-<code>YOLOv8</code> <code>ESP-IDF</code> <code>Arduino</code> <code>LoRa</code> <code>GitHub Actions</code>
+Correctness > Hype   ·   Reproducibility > “Works on my machine”
 
 </div>
 
-📊 GitHub Activity
+## 🛠️ What I build with
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,typescript,javascript,pytorch,opencv,fastapi,nodejs,react,mongodb,redis,postgres,docker,arduino,git&perline=8" alt="Python, C, C++, TypeScript, JavaScript, PyTorch, OpenCV, FastAPI, Node.js, React, MongoDB, Redis, PostgreSQL, Docker, Arduino, Git"/>
+
+<br><br>
+
+<table>
+<tr>
+<td width="25%" align="center" valign="top">
+<h3>🧠 Cognitive AI</h3>
+<sub>LangGraph · ChromaDB · GraphRAG · MCP</sub>
+</td>
+<td width="25%" align="center" valign="top">
+<h3>🔬 ML Systems</h3>
+<sub>NumPy · CUDA · Transformers · LightGBM</sub>
+</td>
+<td width="25%" align="center" valign="top">
+<h3>🎙️ Multimodal AI</h3>
+<sub>YOLOv8 · MediaPipe · Chatterbox · CLIP</sub>
+</td>
+<td width="25%" align="center" valign="top">
+<h3>🌐 Edge & Distributed</h3>
+<sub>ESP-IDF · LoRa · MQTT · BullMQ</sub>
+</td>
+</tr>
+</table>
+
+</div>
+
+## 🎓 Along the way
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>Learning</h3>
+
+<b>B.Tech, Computer Science & Engineering (AI/ML)</b><br>
+SGT University · 🏆 100% Merit Scholarship
+
+<b>Microsoft Azure</b><br>
+AI-900 · AZ-900
+
+<b>Job simulations</b><br>
+Deloitte Data Analytics · Forage Investment Banking
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Working with others</h3>
+
+<b>Colado</b><br>
+Frontend and AI product work, including context retention and better LLM workflows.
+
+<b>SGT Navigator</b><br>
+Backend APIs, authentication and databases for university workflows.
+
+</td>
+</tr>
+</table>
+
+</div>
+
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -377,110 +499,27 @@ Can it be replaced?
 
 </div>
 
-The cards above are generated from your public GitHub activity. The “Top Languages” card reflects repository language composition rather than programming skill level.
-
-🎓 Experience & Learning
+## 🧭 The next chapter
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-Education
-
-B.Tech — Computer Science & Engineering (AI/ML)
-
-🏆 100% Merit Scholarship Recipient
-
-Certifications
-
-AI-900 · AZ-900
-
-Deloitte Data Analytics Job Simulation
-
-Investment Banking Job Simulation — Forage
-
-</td>
-<td width="50%" valign="top">
-
-Engineering Contributions
-
-Colado
-
-Frontend and AI-oriented product engineering, including context retention and LLM workflow improvements.
-
-SGT Navigator
-
-Backend engineering involving APIs, authentication, database operations and university-focused workflows.
-
-</td>
-</tr>
-</table>
+<b>REMEMBER → REASON → PERCEIVE → PLAN → ACT → ADAPT</b>
 
 </div>
 
-🧭 Current Direction
+I've built these pieces one at a time. The goal is one system that does all six reliably. Next up:
+
+- **UDCS:** run one training job across two PCs and measure the speedup
+- **qsim:** reach 30 qubits
+- **Argos Atlas:** run for a full week without supervision
 
 <div align="center">
 
-From AI Capability → AI System
+<br>
 
-Prototype
-↓
-Domain Model
-↓
-Architecture
-↓
-Tests & Simulation
-↓
-Observability
-↓
-Deployment
-↓
-Maintenance
-↓
-Retirement / Replacement
+<b>Models are components. Systems are the product.</b>
 
-</div>
-
-The long-term goal is to build systems that can:
-
-<div align="center">
-
-REMEMBER → REASON → PERCEIVE → PLAN → ACT → ADAPT
-
-</div>
-
-and do so reliably in the real world.
-
-🎯 What I'm Exploring
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/AI%20Architecture-Cognitive%20Systems-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Agents-Memory%20%7C%20Planning-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ML%20Infrastructure-Autodiff%20%7C%20Compression-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Voice%20AI-Identity%20%7C%20Realtime-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Computer%20Vision-Perception%20%7C%20Fusion-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Edge%20AI-Embedded%20%7C%20Offline-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Distributed%20Systems-Devices%20%7C%20Protocols-111827?style=for-the-badge"/>
-
-</div>
-
-✦ A Few Things I Care About
-
-<div align="center">
-
-Correctness > Hype   ·   Architecture > Glue Code   ·   Measurement > Claims
-
-Interfaces > Coupling   ·   Reproducibility > “Works on my machine”   ·   Systems > Isolated Models
-
-</div>
-
-<div align="center">
-
-Let's Build Something Real.
+Let's build something real.
 
 <a href="mailto:yashkadyan2008@gmail.com">
 <img src="https://img.shields.io/badge/Email-yashkadyan2008%40gmail.com-334155?style=for-the-badge&logo=gmail&logoColor=white"/>
@@ -488,10 +527,6 @@ Let's Build Something Real.
 <a href="https://www.linkedin.com/in/yash-choudhary-a0a070381/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
-<br><br>
-
-<sub>Building systems that are inspectable, measurable and useful.</sub>
 
 <br><br>
 
