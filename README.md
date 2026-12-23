@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=210&section=header&text=Yash%20Choudhary&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20Infrastructure%20%7C%20Edge%20%26%20Distributed%20Systems&descAlignY=64&descSize=18">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=210&section=header&text=Yash%20Choudhary&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20Infrastructure%20%7C%20Edge%20%26%20Distributed%20Systems&descAlignY=64&descSize=18">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=210&section=header&text=Yash%20Choudhary&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20Infrastructure%20%7C%20Edge%20%26%20Distributed%20Systems&descAlignY=64&descSize=18" width="100%" alt="Yash Choudhary"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a%2C50:1e293b%2C100:2563eb&height=210&section=header&text=Yash%20Choudhary&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20Infrastructure%20%7C%20Edge%20%26amp%3B%20Distributed%20Systems&descAlignY=64&descSize=18">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a%2C50:1e293b%2C100:2563eb&height=210&section=header&text=Yash%20Choudhary&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20Infrastructure%20%7C%20Edge%20%26amp%3B%20Distributed%20Systems&descAlignY=64&descSize=18">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a%2C50:1e293b%2C100:2563eb&height=210&section=header&text=Yash%20Choudhary&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20Infrastructure%20%7C%20Edge%20%26amp%3B%20Distributed%20Systems&descAlignY=64&descSize=18" width="100%" alt="Yash Choudhary"/>
 </picture>
 
 # Yash Choudhary
@@ -185,6 +185,69 @@ A systems project designed around <b>edge intelligence, unreliable connectivity,
 
 </td>
 </tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h2>🖥️ <a href="https://github.com/Yash-200608/UDCS">UDCS</a></h2>
+
+<strong>University Distributed Compute System</strong>
+
+Turns idle lab PCs into a shared CPU and GPU pool for researchers, where <b>the person at the keyboard always comes first</b>.
+
+<img src="https://img.shields.io/badge/Architecture-Distributed%20Compute-ea580c?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-Scheduling%20%7C%20Isolation%20%7C%20Recovery-0f172a?style=flat-square"/>
+
+<br><br>
+
+<code>Submit → Schedule → Pull → Sandbox → Verify</code>
+
+<br><br>
+
+<ul>
+<li>Pull-based agents with no open ports</li>
+<li>Leases, fencing + automatic requeue</li>
+<li>Fair-share scheduling</li>
+<li>Governor that yields to local users</li>
+<li>AppContainer + Job Object sandbox</li>
+<li>Checkpoint and resume</li>
+<li>Hash-verified results</li>
+<li>Tested on one PC so far</li>
+</ul>
+
+<a href="https://github.com/Yash-200608/UDCS">View repository →</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h2>⚛️ <a href="https://github.com/Yash-200608/gpu-quantum-sim">qsim</a></h2>
+
+<strong>GPU Quantum Circuit Simulator</strong>
+
+A state-vector simulator with its own gate kernels on CUDA, <b>validated against Qiskit</b> and benchmarked against Qiskit Aer.
+
+<img src="https://img.shields.io/badge/Architecture-State%20Vector%20Engine-0891b2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-CUDA%20%7C%20Kernels%20%7C%20Benchmarks-0f172a?style=flat-square"/>
+
+<br><br>
+
+<code>Circuit → Kernels → State → Sample / Expect</code>
+
+<br><br>
+
+<ul>
+<li>29 qubits on a 12 GB GPU</li>
+<li>Controlled, diagonal + swap gate kernels</li>
+<li>Memory checks before a circuit runs</li>
+<li>Import from and export to Qiskit</li>
+<li>29-qubit QFT: 5.70 s vs 13.23 s for Aer GPU</li>
+<li>Aer is faster on GHZ + double precision</li>
+</ul>
+
+<a href="https://github.com/Yash-200608/gpu-quantum-sim">View repository →</a>
+
+</td>
+</tr>
 </table>
 
 </div>
@@ -215,6 +278,29 @@ A systems project designed around <b>edge intelligence, unreliable connectivity,
 <code>OpenCV</code> <code>YOLOv8</code> <code>IMU</code> <code>Arduino</code>
 <br><br>
 <a href="https://github.com/Yash-200608/mobility-assistant">Explore →</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<h3>🔎 RCA Copilot</h3>
+<p>Drafts root cause investigations for drug manufacturing, checking each value against a quote in the report.</p>
+<code>LangGraph</code> <code>FastAPI</code> <code>React</code> <code>PostgreSQL</code>
+<br><br>
+<a href="https://github.com/Yash-200608/rca-copilot">Explore →</a>
+</td>
+<td width="33%" valign="top">
+<h3>⚖️ LLM Eval</h3>
+<p>Tests whether a local 7B model can judge factual support. It scored 0.48 kappa against a 0.60 pass mark.</p>
+<code>Ollama</code> <code>RAGAS</code> <code>DeepEval</code>
+<br><br>
+<a href="https://github.com/Yash-200608/llm-eval">Explore →</a>
+</td>
+<td width="33%" valign="top">
+<h3>📐 GeoConstraint</h3>
+<p>3D geometry library and constraint solver, built on the kind of maths behind CAD sketches.</p>
+<code>C++20</code> <code>Eigen</code> <code>CMake</code> <code>Catch2</code>
+<br><br>
+<a href="https://github.com/Yash-200608/GeoConstraint">Explore →</a>
 </td>
 </tr>
 </table>
